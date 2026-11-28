@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T14:45:25.844075+00:00",
-  "count": 229,
+  "generated_at": "2026-11-28T23:06:50.476791+00:00",
+  "count": 231,
   "china_count": 45,
   "topic_counts": {
     "humanoides": 6,
-    "modelos": 145,
-    "agentes": 36,
+    "modelos": 148,
+    "agentes": 33,
     "biomedica": 8,
     "defesa": 10,
     "telecom": 27
@@ -104,7 +104,7 @@
     {
       "source": "The Decoder",
       "status": "ok (10 itens)",
-      "kept": 9
+      "kept": 10
     },
     {
       "source": "MIT Tech Review",
@@ -139,7 +139,7 @@
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "Ars Technica",
@@ -429,6 +429,62 @@
   ],
   "items": [
     {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 51,
+      "date": "2026-11-28T20:45:00+00:00",
+      "ts": 1795898700.0
+    },
+    {
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods....",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 67,
+      "date": "2026-11-28T18:46:09+00:00",
+      "ts": 1795891569.0
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful...",
+      "source": "Simon Willison",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 54,
+      "date": "2026-11-28T17:45:40+00:00",
+      "ts": 1795887940.0
+    },
+    {
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 31,
+      "date": "2026-11-28T14:45:01+00:00",
+      "ts": 1795877101.0
+    },
+    {
       "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
       "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
       "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of...",
@@ -659,21 +715,6 @@
       "relevance": 63,
       "date": "2026-11-27T16:05:23+00:00",
       "ts": 1795795523.0
-    },
-    {
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 67,
-      "date": "2026-11-27T15:37:47+00:00",
-      "ts": 1795793867.0
     },
     {
       "title": "STAT+: Here are some health AI conversation starters for the holidays",
@@ -1520,20 +1561,6 @@
       "ts": 1795496474.0
     },
     {
-      "title": "datasette-agent 0.7a1",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-      "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 54,
-      "date": "2026-11-24T03:45:57+00:00",
-      "ts": 1795491957.0
-    },
-    {
       "title": "China’s Z.ai ‘aggressively’ using looped transformer method to improve AI models",
       "link": "https://www.scmp.com/tech/big-tech/article/3375517/chinas-zai-aggressively-using-looped-transformer-method-improve-ai-models",
       "summary": "Chinese artificial intelligence company Z.ai has credited an emerging technique – one that has drawn scrutiny from AI safety researchers – with helping its newly released flagship model achieve significant performance gains over its predecessor while improving computational efficiency. The release marks the first time...",
@@ -1711,6 +1738,20 @@
       "ts": 1795446025.0
     },
     {
+      "title": "'Self-reflective' robot recognizes its limitations",
+      "link": "https://techxplore.com/news/2026-11-robot-limitations.html",
+      "summary": "A new AI model developed by researchers at the Technical University of Munich (TUM) teaches robots to recognize their own limitations. When they encounter an unfamiliar situation they cannot handle, for example, they simply stop and wait for someone to help them. This enables robots to continuously learn new skills...",
+      "source": "TechXplore (IA/ML)",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 42,
+      "date": "2026-11-23T14:48:16+00:00",
+      "ts": 1795445296.0
+    },
+    {
       "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
       "link": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
       "summary": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones. How transparent and regenerative satellite payload architectures differ, and what each choice means for round trip time, link budget,...",
@@ -1875,20 +1916,6 @@
       "relevance": 35,
       "date": "2026-11-21T22:25:35+00:00",
       "ts": 1795299935.0
-    },
-    {
-      "title": "Can teams of AI agents recreate the chain reaction of human decisions?",
-      "link": "https://techxplore.com/news/2026-11-teams-ai-agents-recreate-chain.html",
-      "summary": "At the start of the COVID-19 pandemic in 2020, people hoarded toilet paper. Australians alone bought 39.7 million rolls from the Woolworths supermarket chain in a single week, according to the store's 2020 annual report. It's not the only time that fear of a shortage spiraled into one.",
-      "source": "TechXplore (IA/ML)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 43,
-      "date": "2026-11-21T19:00:06+00:00",
-      "ts": 1795287606.0
     },
     {
       "title": "How to Learn Supply Chain Analytics in 2027 with Claude Code",
@@ -3305,6 +3332,18 @@
       "ts": 1793179800.0
     },
     {
+      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+      "link": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+      "summary": "Education Innovation",
+      "source": "Google Research",
+      "region": "global",
+      "category": "geral",
+      "topics": [],
+      "relevance": 24,
+      "date": "2026-10-27T17:35:00+00:00",
+      "ts": 1793122500.0
+    },
+    {
       "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
       "link": "https://openai.com/index/oracle-apps-in-chatgpt",
       "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
@@ -3580,20 +3619,6 @@
       "relevance": 49,
       "date": "2026-10-15T00:00:00+00:00",
       "ts": 1792022400.0
-    },
-    {
-      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
-      "link": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
-      "summary": "Earth AI",
-      "source": "Google Research",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 39,
-      "date": "2026-10-14T16:14:00+00:00",
-      "ts": 1791994440.0
     },
     {
       "title": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats",
