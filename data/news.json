@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T19:41:46.175917+00:00",
-  "count": 297,
-  "china_count": 57,
+  "generated_at": "2026-12-10T12:05:46.997903+00:00",
+  "count": 302,
+  "china_count": 63,
   "topic_counts": {
     "humanoides": 9,
-    "modelos": 186,
-    "agentes": 55,
-    "biomedica": 14,
+    "modelos": 188,
+    "agentes": 58,
+    "biomedica": 19,
     "defesa": 12,
-    "telecom": 24
+    "telecom": 25
   },
   "sources": [
     {
       "source": "OpenAI",
-      "status": "ok (1451 itens)",
+      "status": "ok (1453 itens)",
       "kept": 12
     },
     {
@@ -73,33 +73,33 @@
     },
     {
       "source": "arXiv cs.AI",
-      "status": "ok (474 itens)",
+      "status": "ok (406 itens)",
       "kept": 8
     },
     {
       "source": "arXiv cs.LG",
-      "status": "ok (458 itens)",
+      "status": "ok (388 itens)",
       "kept": 8
     },
     {
       "source": "arXiv cs.CL",
-      "status": "ok (188 itens)",
+      "status": "ok (155 itens)",
       "kept": 8
     },
     {
       "source": "arXiv cs.CV",
-      "status": "ok (339 itens)",
+      "status": "ok (378 itens)",
       "kept": 6
     },
     {
       "source": "arXiv cs.RO",
-      "status": "ok (165 itens)",
+      "status": "ok (149 itens)",
       "kept": 5
     },
     {
       "source": "MarkTechPost",
       "status": "ok (10 itens)",
-      "kept": 8
+      "kept": 9
     },
     {
       "source": "The Decoder",
@@ -139,7 +139,7 @@
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Ars Technica",
@@ -149,7 +149,7 @@
     {
       "source": "The Verge AI",
       "status": "ok (10 itens)",
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "Wired AI",
@@ -234,7 +234,7 @@
     {
       "source": "SCMP Big Tech",
       "status": "ok (50 itens)",
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "ChinaTalk",
@@ -284,7 +284,7 @@
     {
       "source": "The Guardian (IA)",
       "status": "ok (20 itens)",
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "AI News",
@@ -339,11 +339,11 @@
     {
       "source": "Medical Xpress",
       "status": "ok (30 itens)",
-      "kept": 1
+      "kept": 4
     },
     {
       "source": "arXiv eess.IV (imagem)",
-      "status": "ok (18 itens)",
+      "status": "ok (21 itens)",
       "kept": 0
     },
     {
@@ -408,18 +408,18 @@
     },
     {
       "source": "arXiv eess.SP (sinais)",
-      "status": "ok (41 itens)",
+      "status": "ok (56 itens)",
       "kept": 5
     },
     {
       "source": "arXiv cs.NI (redes)",
-      "status": "ok (22 itens)",
-      "kept": 2
+      "status": "ok (24 itens)",
+      "kept": 4
     },
     {
       "source": "Teletime (BR)",
       "status": "ok (30 itens)",
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "TeleSintese (BR)",
@@ -429,7 +429,979 @@
   ],
   "items": [
     {
-      "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "link": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+      "summary": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code. The post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science .",
+      "source": "Towards Data Science",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 46,
+      "date": "2026-12-10T12:00:00+00:00",
+      "ts": 1796904000.0
+    },
+    {
+      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared...",
+      "source": "MarkTechPost",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-10T11:12:51+00:00",
+      "ts": 1796901171.0
+    },
+    {
+      "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+      "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation would represent a...",
+      "source": "SCMP Tech",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 41,
+      "date": "2026-12-10T10:42:05+00:00",
+      "ts": 1796899325.0
+    },
+    {
+      "title": "AI and radiologists do best when each helps the other",
+      "link": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
+      "summary": "Radiologists and artificial intelligence (AI) can make more accurate assessments of brain tumor scans when they support each other, finds a new study led by University College London (UCL) researchers.",
+      "source": "Medical Xpress",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 41,
+      "date": "2026-12-10T10:00:13+00:00",
+      "ts": 1796896813.0
+    },
+    {
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 67,
+      "date": "2026-12-10T09:27:12+00:00",
+      "ts": 1796894832.0
+    },
+    {
+      "title": "A free Chinese AI model now hacks as well as Claude did in June",
+      "link": "https://dailyai.com/2026/12/a-free-chinese-ai-model-now-hacks-as-well-as-claude-did-in-june/",
+      "summary": "The UK's AI Security Institute found that Kimi K3.1 Pro, an open-weight model from Moonshot AI, matched Claude Mythos 5 in simulated network attacks, for about 42 dollars a successful run. The post A free Chinese AI model now hacks as well as Claude did in June appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 69,
+      "date": "2026-12-10T09:01:44+00:00",
+      "ts": 1796893304.0
+    },
+    {
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 61,
+      "date": "2026-12-10T08:32:45+00:00",
+      "ts": 1796891565.0
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in...",
+      "source": "Simon Willison",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-10T07:35:15+00:00",
+      "ts": 1796888115.0
+    },
+    {
+      "title": "Google Brings OpenAI and Anthropic’s Models to Gemini Agent",
+      "link": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+      "summary": "The rollout also introduces minis, which can handle individual and team responsibilities and operate as extensions of an employee’s Gemini agent.",
+      "source": "Analytics India",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 64,
+      "date": "2026-12-10T06:02:30+00:00",
+      "ts": 1796882550.0
+    },
+    {
+      "title": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses",
+      "link": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
+      "summary": "The company has reported a 27% drop in average energy consumption and a 49% reduction in on-site water use between March and July.",
+      "source": "Analytics India",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 60,
+      "date": "2026-12-10T05:54:44+00:00",
+      "ts": 1796882084.0
+    },
+    {
+      "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+      "link": "https://arxiv.org/abs/2612.14924",
+      "summary": "arXiv:2612.14924v1 Announce Type: new Abstract: We present OpenFrogNano, an open-source 4B coding agent trained through three rounds of reinforcement learning (RL) from the post-trained Qwen/Qwen3.5-4B checkpoint, without additional supervised fine-tuning or teacher trajectory distillation. The release includes three...",
+      "source": "arXiv cs.LG",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 80,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
+      "link": "https://arxiv.org/abs/2612.14880",
+      "summary": "arXiv:2612.14880v1 Announce Type: cross Abstract: We present Alfa 1, a ~520M-parameter language model trained from scratch (own tokenizer, corpus and recipe, no pre-existing weights) with Spanish as the main language of the corpus and a Llama/Qwen-style architecture (RoPE, RMSNorm, SwiGLU, GQA). To the best of our...",
+      "source": "arXiv cs.LG",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 76,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "link": "https://arxiv.org/abs/2612.11333",
+      "summary": "arXiv:2612.11333v2 Announce Type: replace Abstract: Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 73,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+      "link": "https://arxiv.org/abs/2612.14382",
+      "summary": "arXiv:2612.14382v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully...",
+      "source": "arXiv cs.AI",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 71,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "link": "https://arxiv.org/abs/2612.15424",
+      "summary": "arXiv:2612.15424v1 Announce Type: new Abstract: Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the...",
+      "source": "arXiv cs.LG",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 71,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+      "link": "https://arxiv.org/abs/2611.40377",
+      "summary": "arXiv:2611.40377v3 Announce Type: replace Abstract: A central divide separates explicit chain-of-thought (CoT) reasoning, which verbalizes one surface token at a time, from representation-space world models, which aim to predict and plan over abstract states. We introduce StepJEPA, a novel framework that establishes...",
+      "source": "arXiv cs.CL",
+      "region": "china",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 71,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "link": "https://arxiv.org/abs/2612.13801",
+      "summary": "arXiv:2612.13801v1 Announce Type: cross Abstract: Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that...",
+      "source": "arXiv cs.AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Toward Trustworthy Risk Detection: Evaluating Prompting Strategies for Compact Vision-Language Models",
+      "link": "https://arxiv.org/abs/2612.14206",
+      "summary": "arXiv:2612.14206v1 Announce Type: cross Abstract: Compact open-weight vision-language models (VLMs) enable surveillance-video risk detection to be studied without task-specific training or proprietary cloud inference. We evaluate Qwen3-VL-8B, Gemma-3-4B, and InternVL3.5-8B as zero-shot video-level classifiers under...",
+      "source": "arXiv cs.AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "link": "https://arxiv.org/abs/2612.15167",
+      "summary": "arXiv:2612.15167v1 Announce Type: cross Abstract: Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that...",
+      "source": "arXiv cs.AI",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes",
+        "biomedica"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "QwenVLConnector: A Fast, Unified Medical VLM Chatbot for Fine-Grained Clinical Perception and Text Generation",
+      "link": "https://arxiv.org/abs/2609.23139",
+      "summary": "arXiv:2609.23139v2 Announce Type: replace-cross Abstract: Most medical vision-language models (VLMs) excel at open-ended report generation and VQA but provide limited support for structured, fine-grained clinical perception within a unified interface. We present QwenVLConnector, a Qwen2.5-VL-based medical chatbot that...",
+      "source": "arXiv cs.AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "biomedica",
+        "modelos"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+      "link": "https://arxiv.org/abs/2612.07676",
+      "summary": "arXiv:2612.07676v2 Announce Type: replace-cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over...",
+      "source": "arXiv cs.AI",
+      "region": "china",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
+      "link": "https://arxiv.org/abs/2602.05897",
+      "summary": "arXiv:2602.05897v3 Announce Type: replace Abstract: As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings. However, they are prone to faithfulness hallucinations, especially in intermediate...",
+      "source": "arXiv cs.CL",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models",
+      "link": "https://arxiv.org/abs/2612.14188",
+      "summary": "arXiv:2612.14188v1 Announce Type: new Abstract: Recent research in Video-Language Models has primarily focused on developing Video Foundation Models (ViFMs) by scaling video-text pair datasets. Meanwhile, the compositional reasoning abilities of ViFMs have gained increasing attention, raising a key question: Does...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics",
+      "link": "https://arxiv.org/abs/2612.14823",
+      "summary": "arXiv:2612.14823v1 Announce Type: cross Abstract: Agentic video analytics systems answer queries over long videos via iterative evidence retrieval and vision-language model (VLM) inference. Serving concurrent queries over shared video corpora incurs substantial compute and GPU memory costs for visual encoding and LLM...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 70,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+      "link": "https://arxiv.org/abs/2612.15066",
+      "summary": "arXiv:2612.15066v1 Announce Type: new Abstract: The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety...",
+      "source": "arXiv cs.AI",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 69,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "link": "https://arxiv.org/abs/2612.15445",
+      "summary": "arXiv:2612.15445v1 Announce Type: new Abstract: Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly...",
+      "source": "arXiv cs.AI",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 69,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge",
+      "link": "https://arxiv.org/abs/2612.10495",
+      "summary": "arXiv:2612.10495v2 Announce Type: replace Abstract: We present the neural compression approach that won the Embed2Scale data challenge at CVPR 2025. Utilizing a set of foundation models (FMs), our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional...",
+      "source": "arXiv cs.LG",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 69,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "link": "https://arxiv.org/abs/2612.14481",
+      "summary": "arXiv:2612.14481v1 Announce Type: cross Abstract: Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs...",
+      "source": "arXiv cs.LG",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 68,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Local Repair and Downstream Reliability in Medical VLMs: A Controlled Study",
+      "link": "https://arxiv.org/abs/2612.09363",
+      "summary": "arXiv:2612.09363v2 Announce Type: replace Abstract: Medical vision-language models answer sequences of questions about chest X-rays. We study whether correcting one wrong answer helps them answer the remaining questions correctly. Using MedGemma-4B and Qwen2.5-VL-7B on CXReasonBench, we separate target repair,...",
+      "source": "arXiv cs.LG",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "biomedica",
+        "modelos"
+      ],
+      "relevance": 68,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward",
+      "link": "https://arxiv.org/abs/2612.14244",
+      "summary": "arXiv:2612.14244v1 Announce Type: new Abstract: Recently, test-time scaling (TTS) has emerged as a promising paradigm for enhancing pretrained diffusion models at inference time. However, diffusion TTS methods face two key limitations. First, existing methods often rely on standard Gaussian sampling, which uses the...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 68,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Score Frames, Select Tokens: Question-Weighted Cross-Frame Token Coverage for Video Large Language Models",
+      "link": "https://arxiv.org/abs/2612.14545",
+      "summary": "arXiv:2612.14545v1 Announce Type: new Abstract: Training-free visual token compression enables efficient video understanding with large language models (LLMs) by reducing the number of visual tokens processed by the LLM. Existing question-aware methods typically operate at either the token level, scoring and selecting...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 68,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+      "link": "https://arxiv.org/abs/2612.14033",
+      "summary": "arXiv:2612.14033v1 Announce Type: new Abstract: Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on limited hardware. Knowledge distillation is a method that allows to...",
+      "source": "arXiv cs.LG",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 67,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts",
+      "link": "https://arxiv.org/abs/2612.15289",
+      "summary": "arXiv:2612.15289v1 Announce Type: new Abstract: The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-art methods require extensive retraining when deployed in distinct...",
+      "source": "arXiv cs.CV",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 67,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
+      "link": "https://arxiv.org/abs/2612.13983",
+      "summary": "arXiv:2612.13983v1 Announce Type: cross Abstract: Serial residual vector quantization (RVQ) decoding takes 65% of static-KV CUDA graph latency in Qwen3-Omni-30B-A3B, 82% in Sesame CSM-1B, and up to 89% under fused vLLM-Omni Talker decoding. Naive truncation breaks closed-loop generation; single-space resynthesis and...",
+      "source": "arXiv cs.LG",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 66,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "link": "https://arxiv.org/abs/2612.14537",
+      "summary": "arXiv:2612.14537v1 Announce Type: cross Abstract: As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 66,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "SPES: Memory-Efficient Decentralized Pretraining of Mixture-of-Experts Language Models",
+      "link": "https://arxiv.org/abs/2602.11543",
+      "summary": "arXiv:2602.11543v4 Announce Type: replace Abstract: Pretraining large language models (LLMs) typically requires centralized clusters with thousands of high-memory GPUs (e.g., H100/A100). Recent decentralized training methods reduce communication overhead by employing federated optimization; however, they still need to...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 66,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption",
+      "link": "https://arxiv.org/abs/2612.13580",
+      "summary": "arXiv:2612.13580v2 Announce Type: replace Abstract: Robot-Use Agents (RUAs) enable coding models to control robots without Vision-Language-Action (VLA) training, yet coupling motion code with visual termination forces either slow step-by-step regeneration or brittle open-loop scripts. We introduce FlashRUA, a...",
+      "source": "arXiv cs.RO",
+      "region": "china",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 66,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "link": "https://arxiv.org/abs/2612.13750",
+      "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 65,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Can Language Models Learn When to Draw Scalar Implicatures?",
+      "link": "https://arxiv.org/abs/2612.14399",
+      "summary": "arXiv:2612.14399v1 Announce Type: new Abstract: Recent work trains language models to draw pragmatic inferences, such as reading \"some\" as \"not all\", and reports that they draw them more often. We test whether training also teaches models when such an inference is not warranted. We study scalar implicature, whose...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 65,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents",
+      "link": "https://arxiv.org/abs/2612.14636",
+      "summary": "arXiv:2612.14636v1 Announce Type: new Abstract: Large language models increasingly act as long-horizon search agents that gather evidence and coordinate tool use over many interaction turns. Training these agents relies on high-quality interaction trajectories, commonly synthesized through rejection sampling...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 65,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Design of the IBM Granite 5.0 TurboCTC ASR Model",
+      "link": "https://arxiv.org/abs/2609.20104",
+      "summary": "arXiv:2609.20104v2 Announce Type: replace Abstract: We describe the architecture, training methodology and inference speedups of Granite 5.0 Turbo CTC, a 470 million parameter encoder-only model with an excellent speed-accuracy tradeoff. The architecture uses pyramidal temporal subsampling within Conformer blocks...",
+      "source": "arXiv cs.CL",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 65,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "link": "https://arxiv.org/abs/2612.15351",
+      "summary": "arXiv:2612.15351v1 Announce Type: new Abstract: Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the...",
+      "source": "arXiv cs.RO",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 65,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "The Road to Physical AI in Wireless Networks",
+      "link": "https://arxiv.org/abs/2612.15067",
+      "summary": "arXiv:2612.15067v1 Announce Type: new Abstract: Artificial intelligence (AI) has become integral to cellular networks as they evolve toward AI-native designs. Conventional AI learns one task from network data, and Generative AI adds broad network knowledge that adapts to new goals without retraining. Agentic AI builds...",
+      "source": "arXiv eess.SP (sinais)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "humanoides",
+        "telecom"
+      ],
+      "relevance": 63,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "link": "https://arxiv.org/abs/2612.15479",
+      "summary": "arXiv:2612.15479v1 Announce Type: new Abstract: Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$...",
+      "source": "arXiv cs.RO",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 62,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "link": "https://arxiv.org/abs/2612.06021",
+      "summary": "arXiv:2612.06021v3 Announce Type: replace Abstract: Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency can stretch the completion time...",
+      "source": "arXiv cs.RO",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 62,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "link": "https://arxiv.org/abs/2612.15093",
+      "summary": "arXiv:2612.15093v1 Announce Type: new Abstract: General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code...",
+      "source": "arXiv cs.RO",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 61,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence",
+      "link": "https://arxiv.org/abs/2612.14476",
+      "summary": "arXiv:2612.14476v1 Announce Type: new Abstract: Existing data-driven physical-layer methods often show limited generalization across different scenarios. Most primarily learn the statistical dependencies present in channel state information (CSI) and cannot explicitly model how user mobility through the propagation...",
+      "source": "arXiv eess.SP (sinais)",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos",
+        "telecom"
+      ],
+      "relevance": 60,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "GLo-MAPPO: Multi-Agent Deep Reinforcement Learning for Energy-Efficient UAV-Assisted LoRa Networks",
+      "link": "https://arxiv.org/abs/2509.17676",
+      "summary": "arXiv:2509.17676v4 Announce Type: replace Abstract: The rapid advancement of Low-Power Wide Area Networks (LPWANs), particularly Long Range (LoRa) technology, has positioned them as a cornerstone of Next-Generation Internet of Things (NG-IoT) applications. Despite their long-range and low-power advantages, achieving...",
+      "source": "arXiv cs.NI (redes)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes",
+        "defesa"
+      ],
+      "relevance": 58,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "A Network Arena for Benchmarking AI Agents on Network Troubleshooting",
+      "link": "https://arxiv.org/abs/2512.16381",
+      "summary": "arXiv:2512.16381v2 Announce Type: replace Abstract: Agentic AI has undoubted potential for automating network operation and management (O&M). At the same time, a fair assessment of AI agents' network troubleshooting abilities requires a benchmark with sufficient level of reliability, realism, diversity and scale....",
+      "source": "arXiv cs.NI (redes)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 57,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Prediction-Powered Adaptive Evaluation of AI-based Wireless Systems",
+      "link": "https://arxiv.org/abs/2612.14748",
+      "summary": "arXiv:2612.14748v1 Announce Type: new Abstract: Benchmarks for AI-based wireless functions ideally combine a large test dataset, or alternatively a simulation or emulation platform, with a library of historical models that were designed and evaluated by others. Evaluating a new candidate model on such a benchmark can...",
+      "source": "arXiv eess.SP (sinais)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "telecom"
+      ],
+      "relevance": 52,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+      "link": "https://arxiv.org/abs/2612.08880",
+      "summary": "arXiv:2612.08880v1 Announce Type: cross Abstract: Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues. While dense Artificial Neural Networks (ANNs) dominate MSA benchmarks, their steep computational overhead impedes deployment...",
+      "source": "arXiv cs.NI (redes)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 51,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+      "link": "https://arxiv.org/abs/2612.13230",
+      "summary": "arXiv:2612.13230v1 Announce Type: cross Abstract: Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their...",
+      "source": "arXiv eess.SP (sinais)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos",
+        "agentes",
+        "biomedica"
+      ],
+      "relevance": 49,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Eigen Is All You Need: Efficient Lidar-Inertial Continuous-Time Odometry with Internal Association",
+      "link": "https://arxiv.org/abs/2402.02337",
+      "summary": "arXiv:2402.02337v3 Announce Type: cross Abstract: In this paper, we propose a continuous-time lidar-inertial odometry (CT-LIO) system named SLICT2, which promotes two main insights. One, contrary to conventional wisdom, CT-LIO algorithm can be optimized by linear solvers in only a few iterations, which is more...",
+      "source": "arXiv eess.SP (sinais)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 47,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds",
+      "link": "https://arxiv.org/abs/2612.15263",
+      "summary": "arXiv:2612.15263v1 Announce Type: cross Abstract: We study backpressure transport on countable graphs with bounded routing corridors, where an autonomous random environment determines which sites are open. Even on an open route, a particle must wait for the Poisson service clock at each departure site. A comparison...",
+      "source": "arXiv cs.NI (redes)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 43,
+      "date": "2026-12-10T05:00:00+00:00",
+      "ts": 1796878800.0
+    },
+    {
+      "title": "From single cells to molecular types of tumors: New open dataset to advance breast cancer research",
+      "link": "https://medicalxpress.com/news/2026-12-cells-molecular-tumors-dataset-advance.html",
+      "summary": "Researchers at the joint Biomedically-Informed AI Laboratory of Skoltech—a VEB.RF Group institution—and the University of Sharjah have created BC-MultiSet, an open dataset that pairs breast cancer cell annotation with clinical data on tumors. The resource will help researchers develop and compare artificial...",
+      "source": "Medical Xpress",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 43,
+      "date": "2026-12-10T04:40:02+00:00",
+      "ts": 1796877602.0
+    },
+    {
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 67,
+      "date": "2026-12-10T04:21:02+00:00",
+      "ts": 1796876462.0
+    },
+    {
+      "title": "Xiaomi Details MiMiMo Looped Language Model Technique Aimed at Upcoming MiMo-V3",
+      "link": "https://pandaily.com/xiaomi-mimimo-looped-language-model-700b-moe",
+      "summary": "Xiaomi disclosed MiMiMo, a looped MoE technique for upcoming MiMo-V3 that adds 0.74% parameters at matched compute; this is a paper, not a model launch.",
+      "source": "Pandaily",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "telecom",
+        "modelos"
+      ],
+      "relevance": 62,
+      "date": "2026-12-10T01:39:35+00:00",
+      "ts": 1796866775.0
+    },
+    {
+      "title": "Horizon Robotics Releases HWM-0 Embodied World Model Trained on Over 107,000 Hours",
+      "link": "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+      "summary": "Horizon Robotics released HWM-0, an embodied world model trained on over 107,000 hours of human, robot and simulation data; reported benchmarks are company self-evaluations.",
+      "source": "Pandaily",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-10T01:39:29+00:00",
+      "ts": 1796866769.0
+    },
+    {
+      "title": "Deep-learning tool could speed the search for treatments for genetic diseases",
+      "link": "https://medicalxpress.com/news/2026-12-deep-tool-treatments-genetic-diseases.html",
+      "summary": "University of Virginia School of Medicine scientists have developed a powerful artificial intelligence tool to determine how subtle changes in the proteins our cells make can affect our health and drive disease. The new tool will accelerate the development of new drugs and treatments for complex diseases, the core...",
+      "source": "Medical Xpress",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 22,
+      "date": "2026-12-10T00:20:08+00:00",
+      "ts": 1796862008.0
+    },
+    {
+      "title": "AI analysis of body composition can gauge fitness of heart patients",
+      "link": "https://medicalxpress.com/news/2026-12-ai-analysis-body-composition-gauge.html",
+      "summary": "Researchers have found that it is possible to estimate heart patients' cardiovascular fitness and their potential risk of dying using AI analysis of CT scans routinely taken alongside heart scans.",
+      "source": "Medical Xpress",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 34,
+      "date": "2026-12-10T00:10:04+00:00",
+      "ts": 1796861404.0
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the...",
+      "source": "Simon Willison",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 67,
+      "date": "2026-12-09T23:56:27+00:00",
+      "ts": 1796860587.0
+    },
+    {
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on...",
+      "source": "MarkTechPost",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 46,
+      "date": "2026-12-09T23:43:06+00:00",
+      "ts": 1796859786.0
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer...",
+      "source": "The Verge AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 57,
+      "date": "2026-12-09T23:19:04+00:00",
+      "ts": 1796858344.0
+    },
+    {
+      "title": "UBS Conference 2026: U.S. Operators Diverge on Fiber, 5G SA Edge, mmWave FWA, and LEO Satellite Connectivity",
+      "link": "https://techblog.comsoc.org/2026/12/09/ubs-conference-2026-u-s-operators-diverge-on-fiber-5g-sa-edge-mmwave-fwa-and-leo-satellite-connectivity/",
+      "summary": "Disclosure: ChatGPT and Google Gemini helped select this topic,; then assisted with topic selection, research and preparation of this article. The author reviewed, edited, and fact-checked the material and is responsible for its content and conclusions. Google Gemini generated the image below on the request of this...",
+      "source": "IEEE ComSoc Tech Blog",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "telecom",
+        "modelos"
+      ],
+      "relevance": 65,
+      "date": "2026-12-09T23:04:51+00:00",
+      "ts": 1796857491.0
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command:...",
+      "source": "Simon Willison",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 62,
+      "date": "2026-12-09T22:58:54+00:00",
+      "ts": 1796857134.0
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new...",
+      "source": "Simon Willison",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 69,
+      "date": "2026-12-09T22:49:53+00:00",
+      "ts": 1796856593.0
+    },
+    {
+      "title": "Amazon trials step-climbing robot delivery dog in Texas",
+      "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+      "summary": "Company says the new system is ‘collaborative’ as it joins fleet of unmanned warehouse robots and aerial drones It has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel. Amazon has begun trials of a new robotic delivery dog that could work alongside...",
+      "source": "The Guardian (IA)",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 51,
+      "date": "2026-12-09T22:39:12+00:00",
+      "ts": 1796855952.0
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "source": "Google AI / DeepMind",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-09T22:30:00+00:00",
+      "ts": 1796855400.0
+    },
+    {
+      "title": "Kunlun Tech’s Skywork AI Releases SkyAudio for Audio Understanding, Generation, and Editing",
+      "link": "https://pandaily.com/kunlun-skywork-skyaudio-audio-understanding-generation-editing",
+      "summary": "Kunlun Tech’s Skywork AI released SkyAudio, combining audio understanding, generation, and editing. The GitHub repo has eval code and the SkyAudio-EditBench benchmark; access is via hosted API.",
+      "source": "Pandaily",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 66,
+      "date": "2026-12-09T22:03:10+00:00",
+      "ts": 1796853790.0
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 45,
+      "date": "2026-12-09T21:17:22+00:00",
+      "ts": 1796851042.0
+    },
+    {
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 62,
+      "date": "2026-12-09T20:27:00+00:00",
+      "ts": 1796848020.0
+    },
+    {
+      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
       "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
       "summary": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
       "source": "STAT News",
@@ -479,6 +1451,20 @@
       "relevance": 61,
       "date": "2026-12-09T18:51:07+00:00",
       "ts": 1796842267.0
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "source": "OpenAI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 73,
+      "date": "2026-12-09T18:00:00+00:00",
+      "ts": 1796839200.0
     },
     {
       "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
@@ -595,20 +1581,6 @@
       "ts": 1796836296.0
     },
     {
-      "title": "AI could help spot cybersecurity gaps in at-home medical monitoring",
-      "link": "https://medicalxpress.com/news/2026-12-ai-cybersecurity-gaps-home-medical.html",
-      "summary": "While we usually think of our home as our safe haven, most people are unaware that they are vulnerable to an increasingly common cybersecurity threat within their own house.",
-      "source": "Medical Xpress",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "biomedica"
-      ],
-      "relevance": 22,
-      "date": "2026-12-09T15:40:14+00:00",
-      "ts": 1796830814.0
-    },
-    {
       "title": "DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more",
       "link": "https://dailyai.com/2026/12/dailyai-briefing-googles-gemini-agent-lets-in-claude-plus-4-more/",
       "summary": "Google's Gemini agent goes global with Claude and OpenAI models, Mecka raises 126 million dollars, the EU names its first cloud gatekeepers, Claude helps find a possible dwarf planet, and QuickBooks arrives in Claude. The post DailyAI Briefing: Google’s Gemini agent lets in Claude, plus 4 more appeared first on...",
@@ -624,7 +1596,7 @@
       "ts": 1796830750.0
     },
     {
-      "title": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
+      "title": "STAT+: The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium",
       "link": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
       "summary": "In this edition of AI Prognosis: Takeaways from the Machine Learning for Health symposium in Sydney, and other health AI news you need to know.",
       "source": "STAT News",
@@ -821,6 +1793,20 @@
       "ts": 1796807689.0
     },
     {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "source": "OpenAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 69,
+      "date": "2026-12-09T09:00:00+00:00",
+      "ts": 1796806800.0
+    },
+    {
       "title": "Samsung has found AI-RAN use for Nvidia – but not like Nokia's",
       "link": "https://www.lightreading.com/5g/samsung-has-found-ai-ran-use-for-nvidia-but-not-like-nokia-s",
       "summary": "Nvidia's chips could play a role in supporting Samsung's more advanced RAN algorithms and already feature in its research activities.",
@@ -933,568 +1919,6 @@
       "ts": 1796793329.0
     },
     {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "link": "https://arxiv.org/abs/2612.11826",
-      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this...",
-      "source": "arXiv cs.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 79,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Architecture-aware Kimi Delta Attention Inference on AMX CPUs",
-      "link": "https://arxiv.org/abs/2612.12960",
-      "summary": "arXiv:2612.12960v1 Announce Type: cross Abstract: Contemporary CPUs equipped with Intel Advanced Matrix Extensions (AMX) bring substantial matrix compute to LLM inference, while Kimi Delta Attention (KDA), a delta-rule linear-attention mechanism, is rapidly gaining adoption in production models. Yet existing KDA...",
-      "source": "arXiv cs.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 75,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Abra: Scaling Diffusion Image Training",
-      "link": "https://arxiv.org/abs/2608.17286",
-      "summary": "arXiv:2608.17286v2 Announce Type: replace Abstract: Compute-optimal scaling laws guide the training of frontier language models yet remain largely unexplored for visual generation. We present a systematic scaling law study for text-to-image diffusion models using Abra, a controlled family of flow-matching transformers...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 74,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
-      "link": "https://arxiv.org/abs/2611.30997",
-      "summary": "arXiv:2611.30997v2 Announce Type: replace Abstract: General-purpose robots have long been a central goal in robotics, and agentic robotics pursues this goal with planners (such as GPT-6 Astra and Claude Fable 5.2) that operate robots through tool calls. However, recent post-training methods train each open-weight...",
-      "source": "arXiv cs.RO",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 74,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "ProcessLID: Step-wise Internal Reward in LLM Reasoning via Local Intrinsic Dimension",
-      "link": "https://arxiv.org/abs/2612.12665",
-      "summary": "arXiv:2612.12665v1 Announce Type: new Abstract: Accurate step-level correctness signals are key to reliable LLM mathematical reasoning. Prior work either invokes external judges or Process Reward Models at inference time, incurring heavy compute, or leverages internal representations but yields outcome-level signals...",
-      "source": "arXiv cs.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 72,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "link": "https://arxiv.org/abs/2612.13358",
-      "summary": "arXiv:2612.13358v1 Announce Type: cross Abstract: Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full...",
-      "source": "arXiv cs.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 72,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
-      "link": "https://arxiv.org/abs/2612.12509",
-      "summary": "arXiv:2612.12509v1 Announce Type: cross Abstract: Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. We find that a...",
-      "source": "arXiv cs.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "4DMemory: Benchmarking Long-Horizon Spatiotemporal Memory with Harness-Augmented Agents",
-      "link": "https://arxiv.org/abs/2610.32332",
-      "summary": "arXiv:2610.32332v2 Announce Type: replace-cross Abstract: Humans process multimodal streams spanning hours to years by building persistent, fine-grained spatiotemporal memories for long-horizon reasoning. However, existing video benchmarks bind each question to a few hours of video, while foundation models struggle to...",
-      "source": "arXiv cs.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "link": "https://arxiv.org/abs/2611.38036",
-      "summary": "arXiv:2611.38036v2 Announce Type: replace-cross Abstract: Generative models of text and images have become remarkably capable, but pen strokes, the sequences of pen positions behind handwriting and drawing, have received far less attention. Can one small transformer learn to hold a pen? We introduce PenGPT, a...",
-      "source": "arXiv cs.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "link": "https://arxiv.org/abs/2612.12933",
-      "summary": "arXiv:2612.12933v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple,...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Training decision models for simulating human respondents",
-      "link": "https://arxiv.org/abs/2611.31613",
-      "summary": "arXiv:2611.31613v2 Announce Type: replace-cross Abstract: Researchers increasingly use large language models (LLMs) as synthetic respondents in behavioral experiments, yet off-the-shelf models severely bias downstream inference. Post-inference calibration methods debias synthetic choice data with target-study human...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings",
-      "link": "https://arxiv.org/abs/2509.24958",
-      "summary": "arXiv:2509.24958v3 Announce Type: replace Abstract: Clinical competence requires both static decision-making and proactive inquiry. While Large Language Models (LLMs) excel at static medical reasoning, evaluating their dynamic inquiry skills remains challenging. To bypass prohibitive human evaluation costs, research...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes",
-        "biomedica"
-      ],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching",
-      "link": "https://arxiv.org/abs/2612.02624",
-      "summary": "arXiv:2612.02624v3 Announce Type: replace Abstract: Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates...",
-      "source": "arXiv cs.CV",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 71,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
-      "link": "https://arxiv.org/abs/2612.13048",
-      "summary": "arXiv:2612.13048v1 Announce Type: new Abstract: Fine-tuning multimodal large language models (MLLMs) on externally supplied data exposes them to backdoor attacks. Existing defenses based on spatial attention concentration struggle with distributed visual and textual triggers, while post-hoc purification requires an...",
-      "source": "arXiv cs.AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "defesa",
-        "modelos"
-      ],
-      "relevance": 70,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-      "link": "https://arxiv.org/abs/2612.11774",
-      "summary": "arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent that zooms in on...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "modelos",
-        "agentes"
-      ],
-      "relevance": 70,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
-      "link": "https://arxiv.org/abs/2612.12468",
-      "summary": "arXiv:2612.12468v1 Announce Type: new Abstract: Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforcement learning (RL) rollouts gets different log-probabilities than the inference engine that generated them, GPUs from different vendors...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 68,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
-      "link": "https://arxiv.org/abs/2612.12938",
-      "summary": "arXiv:2612.12938v1 Announce Type: new Abstract: In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret}...",
-      "source": "arXiv cs.LG",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 68,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Importance-Matrix Control and the Recovery of Unlearned Behavior in llama.cpp",
-      "link": "https://arxiv.org/abs/2612.13071",
-      "summary": "arXiv:2612.13071v1 Announce Type: cross Abstract: Machine unlearning that holds on a released model can lose a substantial part of its effect in the quantized copies people actually run. Unlearning is evaluated on the full-precision release, yet many users run a quantized copy built by a third party, the packager. We...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 68,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Multimodal large language models can match human raters when comparing the quality of photoacoustic images",
-      "link": "https://arxiv.org/abs/2612.13242",
-      "summary": "arXiv:2612.13242v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an...",
-      "source": "arXiv cs.CV",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 68,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Scorpis: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
-      "link": "https://arxiv.org/abs/2612.03702",
-      "summary": "arXiv:2612.03702v3 Announce Type: replace Abstract: Embodied vision-language models require a reusable combination of scene question answering, visual reasoning, and spatial grounding. We introduce Scorpis, an embodied vision-language model built on Qwen3-VL-8B-Instruct, together with its training and evaluation...",
-      "source": "arXiv cs.CV",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 68,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
-      "link": "https://arxiv.org/abs/2612.12317",
-      "summary": "arXiv:2612.12317v1 Announce Type: new Abstract: Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
-      "link": "https://arxiv.org/abs/2612.12289",
-      "summary": "arXiv:2612.12289v1 Announce Type: cross Abstract: Whole-body motion tracking enables humanoids to imitate diverse behaviors, yet extending existing trained policies to a new embodiment typically requires substantial retraining with large-scale motion data and compute. We present AgentMimic, which transfers a tracking...",
-      "source": "arXiv cs.LG",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "humanoides",
-        "agentes"
-      ],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention",
-      "link": "https://arxiv.org/abs/2612.13306",
-      "summary": "arXiv:2612.13306v1 Announce Type: new Abstract: We trained Qwen3-1.7B to answer factual questions or say I don't know, and then trained it with reinforcement learning (RL) on arithmetic puzzles. The model lost hundreds of net points per 1,000 factual questions, almost entirely on questions it had learned to decline,...",
-      "source": "arXiv cs.CL",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks",
-      "link": "https://arxiv.org/abs/2612.13492",
-      "summary": "arXiv:2612.13492v1 Announce Type: new Abstract: Previous research on lightweight models has primarily focused on CNNs and Transformers, while state-space models have recently attracted attention for their linear computational complexity. However, existing lightweight Mamba-based models often exhibit limited inference...",
-      "source": "arXiv cs.CV",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "ForeSeek: Foresight-Driven Reasoning for Long-Form Video Understanding",
-      "link": "https://arxiv.org/abs/2611.26024",
-      "summary": "arXiv:2611.26024v1 Announce Type: cross Abstract: Long-form video understanding, as a fundamental yet crucial vision task, is being revolutionized by multimodal large language model (MLLM)-based video agents. However, the retrieval-driven nature inherent to these agents creates a significant bottleneck, forcing them...",
-      "source": "arXiv cs.CV",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "E$^3$mo-Bench: A Scalable Benchmark for Multimodal Evoked and Expressed Emotion Understanding via Bayesian Pairwise Alignment",
-      "link": "https://arxiv.org/abs/2608.10796",
-      "summary": "arXiv:2608.10796v2 Announce Type: replace Abstract: Understanding both expressed and evoked emotions is critical for multimodal large language models (MLLMs) to achieve comprehensive affect-aware interactions. However, existing benchmarks typically examine expressed and evoked emotions in isolation or are constrained...",
-      "source": "arXiv cs.CV",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 67,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "LLM-based Embeddings: Attention Values Encode Sentence Semantics Better Than Hidden States",
-      "link": "https://arxiv.org/abs/2602.01572",
-      "summary": "arXiv:2602.01572v3 Announce Type: replace Abstract: Sentence representations are foundational to many Natural Language Processing (NLP) applications. While recent methods leverage Large Language Models (LLMs) to derive sentence representations, most rely on final-layer hidden states, which are optimized for next-token...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 66,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Are We Really Measuring Forgetting? Pitfalls in Evaluating Machine Unlearning for Multimodal LLMs",
-      "link": "https://arxiv.org/abs/2610.19613",
-      "summary": "arXiv:2610.19613v3 Announce Type: replace Abstract: As machine unlearning for multimodal large language models (MLLMs) rapidly advances, rigorous evaluation of its effectiveness becomes increasingly important. However, existing benchmarks largely inherit evaluation protocols from text-only unlearning and overlook the...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 65,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
-      "link": "https://arxiv.org/abs/2612.12385",
-      "summary": "arXiv:2612.12385v1 Announce Type: new Abstract: Looped language models (LoopLMs) increase effective depth by repeatedly applying shared Transformer blocks, offering a parameter-efficient approach to reasoning. While knowledge distillation provides a promising way for further enhancing their reasoning capabilities,...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 63,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
-      "link": "https://arxiv.org/abs/2612.12661",
-      "summary": "arXiv:2612.12661v1 Announce Type: new Abstract: In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list. However, existing CB methods are...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 63,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads",
-      "link": "https://arxiv.org/abs/2608.04570",
-      "summary": "arXiv:2608.04570v2 Announce Type: replace Abstract: Personalized LLMs use memory to tailor their responses, but the user attributes they generate may go beyond the evidence. We study this behavior as over-inference (OI) and introduce PMOI Bench (Personalization Memory Over-Inference Benchmark). It combines 150...",
-      "source": "arXiv cs.CL",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 63,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
-      "link": "https://arxiv.org/abs/2612.12919",
-      "summary": "arXiv:2612.12919v1 Announce Type: new Abstract: Vision-language-action (VLA) policies provide reusable motor skills, yet local spatial choices---specifically where to initiate an approach and when to terminate corrective motions---often govern manipulation success. We introduce PreFlight, a training-free interface...",
-      "source": "arXiv cs.RO",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 63,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-      "link": "https://arxiv.org/abs/2612.13193",
-      "summary": "arXiv:2612.13193v1 Announce Type: new Abstract: Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source...",
-      "source": "arXiv cs.RO",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 62,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models",
-      "link": "https://arxiv.org/abs/2612.13438",
-      "summary": "arXiv:2612.13438v1 Announce Type: new Abstract: Remote deployment allows robots to access large embodied foundation models, but inference latency can make cloud representations stale before they are used for action generation. We introduce LeapBot-CE, a training and deployment interface that decouples remote model...",
-      "source": "arXiv cs.RO",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 61,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling",
-      "link": "https://arxiv.org/abs/2612.13580",
-      "summary": "arXiv:2612.13580v1 Announce Type: new Abstract: Robot-Use Agents (RUAs) enable coding Large Language Models (LLMs) to control robots without end-to-end Vision-Language-Action (VLA) or World-Action Model (WAM) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is...",
-      "source": "arXiv cs.RO",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 61,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Benchmarking the Maturity of Large Language Models for O-RAN: Knowledge, Network-State Interpretation, and Intent-Driven Control with Simulator-Verified Scoring",
-      "link": "https://arxiv.org/abs/2612.12787",
-      "summary": "arXiv:2612.12787v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly considered for network analytics and automation in Open Radio Access Networks (O-RAN). This paper presents a three-level benchmark for evaluating LLM capabilities in O-RAN. Level 0 (L0) measures O-RAN knowledge using 450...",
-      "source": "arXiv cs.NI (redes)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "telecom"
-      ],
-      "relevance": 59,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "CTG-FM: A Foundation Model for Intrapartum Cardiotocography Analysis",
-      "link": "https://arxiv.org/abs/2612.12089",
-      "summary": "arXiv:2612.12089v1 Announce Type: new Abstract: Publicly available intrapartum cardiotocography (CTG) data are limited, and labels for tasks such as birth outcome prediction and fetal heart rate deceleration localization are costly to obtain. This study introduces CTG-FM, a lightweight intrapartum CTG foundation model...",
-      "source": "arXiv eess.SP (sinais)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 54,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "ChannelFM-GT: A Generative Transformer-Based Channel Foundation Model for Full-Dimensional Channel Prediction from Digital Twin Environments",
-      "link": "https://arxiv.org/abs/2612.12853",
-      "summary": "arXiv:2612.12853v1 Announce Type: new Abstract: Open and intelligent 6G radio access networks (RANs) require channel intelligence that is independent of vendor-specific implementations and reusable across heterogeneous network functions. However, existing channel predictions lack a unified learning foundation for...",
-      "source": "arXiv eess.SP (sinais)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication",
-      "link": "https://arxiv.org/abs/2604.10296",
-      "summary": "arXiv:2604.10296v2 Announce Type: replace Abstract: Orthogonal frequency-division multiplexing (OFDM) suffers from high peak-to-average power ratio (PAPR) and limited adaptability for integrated sensing and communication (ISAC). Although deep learning enables waveform adaptation, unconstrained training and loss...",
-      "source": "arXiv eess.SP (sinais)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 50,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "CLIC: Closed-Loop Iterative Communications for Split Inference",
-      "link": "https://arxiv.org/abs/2612.13387",
-      "summary": "arXiv:2612.13387v1 Announce Type: new Abstract: Split computing divides a neural network model between an edge device and a server, enabling distributed inference using intermediate activations. However, when bandwidth is limited, transmitting the whole feature representation becomes a bottleneck. To address this...",
-      "source": "arXiv cs.NI (redes)",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 49,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Rethinking Deep Learning for FDD Massive MIMO: Interpretable Feedback and Precoding",
-      "link": "https://arxiv.org/abs/2612.12631",
-      "summary": "arXiv:2612.12631v1 Announce Type: new Abstract: Multiuser precoding in frequency-division duplexing (FDD) massive multiple-input multiple-output (MIMO) systems relies on channel information inferred from a short downlink training sequence and conveyed using a limited number of feedback bits. While end-to-end deep...",
-      "source": "arXiv eess.SP (sinais)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "telecom"
-      ],
-      "relevance": 48,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
-      "title": "Fluid Antenna-Enhanced Maritime D2D Network for Ocean IoT",
-      "link": "https://arxiv.org/abs/2612.11347",
-      "summary": "arXiv:2612.11347v2 Announce Type: replace Abstract: Maritime device-to-device (D2D) networks connect buoys and autonomous surface vessels over the sea surface and enable the ocean Internet of Things (IoT). However, a conventional fixed antenna array cannot avoid destructive multipath combining, which weakens desired...",
-      "source": "arXiv eess.SP (sinais)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "telecom"
-      ],
-      "relevance": 35,
-      "date": "2026-12-09T05:00:00+00:00",
-      "ts": 1796792400.0
-    },
-    {
       "title": "MiniMax Releases MiniMax Code Technical Report Comparing Eight Agent Harnesses on 230 Tasks",
       "link": "https://pandaily.com/minimax-code-technical-report-harness-efficiency",
       "summary": "MiniMax released a technical report on MiniMax Code: with the same M4 model on 230 tasks, it scored 57.59% vs Claude Code's 58.18%, using 57.1% fewer tokens.",
@@ -1522,6 +1946,20 @@
       "relevance": 57,
       "date": "2026-12-09T00:37:21+00:00",
       "ts": 1796776641.0
+    },
+    {
+      "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+      "link": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+      "summary": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior...",
+      "source": "Apple ML Research",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 58,
+      "date": "2026-12-09T00:00:00+00:00",
+      "ts": 1796774400.0
     },
     {
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
@@ -1652,20 +2090,6 @@
       "ts": 1796759571.0
     },
     {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-12-08T19:45:07+00:00",
-      "ts": 1796759107.0
-    },
-    {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
@@ -1722,34 +2146,6 @@
       "ts": 1796757506.0
     },
     {
-      "title": "Quoting Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms ,...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 49,
-      "date": "2026-12-08T19:17:25+00:00",
-      "ts": 1796757445.0
-    },
-    {
-      "title": "Google’s Nano Banana 3 turns flat AI images into editable layers",
-      "link": "https://dailyai.com/2026/12/googles-nano-banana-3-turns-flat-ai-images-into-editable-layers/",
-      "summary": "Google's new image model can split a picture into layers and edit single objects, and it is coming to Gemini, Workspace, Adobe and Figma. The post Google’s Nano Banana 3 turns flat AI images into editable layers appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 47,
-      "date": "2026-12-08T19:01:48+00:00",
-      "ts": 1796756508.0
-    },
-    {
       "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
       "link": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
       "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
@@ -1776,20 +2172,6 @@
       "relevance": 43,
       "date": "2026-12-08T18:08:31+00:00",
       "ts": 1796753311.0
-    },
-    {
-      "title": "Agentes de IA devem ampliar demanda por infraestrutura, prevê Dell",
-      "link": "https://teletime.com.br/08/12/2026/agentes-ia-demanda-dell/",
-      "summary": "A implantação de agentes deve se tornar o principal motor da demanda por infraestrutura de inteligência artificial em 2027, segundo previsão da Dell Technologies. A empresa espera que a expansão desses sistemas aumente a procura por GPUs, CPUs, armazenamento e redes. Por outro lado, também alerta que valor produzido...",
-      "source": "Teletime (BR)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 39,
-      "date": "2026-12-08T17:36:48+00:00",
-      "ts": 1796751408.0
     },
     {
       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -1877,21 +2259,6 @@
       "ts": 1796746323.0
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 44,
-      "date": "2026-12-08T16:00:00+00:00",
-      "ts": 1796745600.0
-    },
-    {
       "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
       "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
       "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
@@ -1920,48 +2287,6 @@
       "ts": 1796737500.0
     },
     {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 42,
-      "date": "2026-12-08T13:11:17+00:00",
-      "ts": 1796735477.0
-    },
-    {
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-      "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 60,
-      "date": "2026-12-08T12:59:58+00:00",
-      "ts": 1796734798.0
-    },
-    {
-      "title": "AI systems raise more money and collect more signatures than seasoned pros",
-      "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-08T12:07:50+00:00",
-      "ts": 1796731670.0
-    },
-    {
       "title": "AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models",
       "link": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
       "summary": "AIM Research benchmark: 19 AI tokenizer families on 12 Indian languages. Chariot Indic Shift 1.17x English, Param-1 7B 1.18x, GPT 1.84x, Claude 2.82x.",
@@ -1976,6 +2301,20 @@
       "ts": 1796722498.0
     },
     {
+      "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+      "link": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+      "summary": "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety.",
+      "source": "Analytics India",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 49,
+      "date": "2026-12-08T08:59:56+00:00",
+      "ts": 1796720396.0
+    },
+    {
       "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
       "link": "https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals",
       "summary": "Alibaba Group Holding has launched what it called the world’s first artificial intelligence (AI) video model capable of generating 45-second clips in one continuous run – a 50 per cent leap over its predecessor – raising the stakes in China’s fiercely contested market. Developed by a lab under the Alibaba Token Hub...",
@@ -1988,20 +2327,6 @@
       "relevance": 49,
       "date": "2026-12-08T08:00:07+00:00",
       "ts": 1796716807.0
-    },
-    {
-      "title": "Ant Digital Opens LingDT-Decision-Fast-1.0, a 1.3B-Active Sparse MoE Decision Model",
-      "link": "https://pandaily.com/ant-digital-lingdt-decision-fast-1-0",
-      "summary": "Ant Digital open-sourced LingDT-Decision-Fast-1.0 on Ling-3.0-tiny (7.9B/1.3B MoE): up to 2.83× throughput vs prior 4B, internal 85.56% on 15 benches. Successor to Oct LingDT-Decision-1.0.",
-      "source": "Pandaily",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 48,
-      "date": "2026-12-08T07:40:07+00:00",
-      "ts": 1796715607.0
     },
     {
       "title": "OmAI Lab Opens VLX-Decide for Edge Multimodal Decisions, With 27B and 2B Weights",
@@ -2100,20 +2425,6 @@
       "relevance": 34,
       "date": "2026-12-07T22:44:13+00:00",
       "ts": 1796683453.0
-    },
-    {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-07T21:46:56+00:00",
-      "ts": 1796680016.0
     },
     {
       "title": "Meta's Muse launches in EU",
@@ -2260,20 +2571,6 @@
       "ts": 1796644800.0
     },
     {
-      "title": "Most Claude Models Did Not Need Supercomputer for Training",
-      "link": "https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder",
-      "summary": "The disclosure has implications for AI regulation, particularly California’s Senate Bill 53 (SB 53), which uses a threshold of 10²⁶ FLOPs to define frontier",
-      "source": "Analytics India",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 58,
-      "date": "2026-12-07T11:29:27+00:00",
-      "ts": 1796642967.0
-    },
-    {
       "title": "AI’s cybersecurity concerns just keep on growing",
       "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
       "summary": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cybersecurity concerns. Public downloads would only be supported if an assessment of “red-line” risks...",
@@ -2344,20 +2641,6 @@
       "ts": 1796569200.0
     },
     {
-      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
-      "link": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
-      "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable. The post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science .",
-      "source": "Towards Data Science",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 44,
-      "date": "2026-12-06T13:00:00+00:00",
-      "ts": 1796562000.0
-    },
-    {
       "title": "Migu Music Formally Launches MGC Music Chinese-Style Model at China AI Conference",
       "link": "https://pandaily.com/migu-music-mgc-music-chinese-style-model-china-ai-conference",
       "summary": "Migu Music formally launched MGC Music at the 2026 China AI Conference, with reported Artificial Analysis top-5/top-4 ranks plus App AI songwriting and a planned API.",
@@ -2370,20 +2653,6 @@
       "relevance": 52,
       "date": "2026-12-06T07:25:46+00:00",
       "ts": 1796541946.0
-    },
-    {
-      "title": "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation",
-      "link": "https://pandaily.com/horizon-robotics-holomotion-2-holobrain-unitree-g1-validation",
-      "summary": "Horizon Robotics released HoloMotion-2 for whole-body control, jointly validated with open HoloBrain-0.5 on a Unitree G1; HoloMotion-2 code and weights were still pending at report time.",
-      "source": "Pandaily",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 55,
-      "date": "2026-12-06T07:25:23+00:00",
-      "ts": 1796541923.0
     },
     {
       "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
@@ -2444,20 +2713,6 @@
       "ts": 1796512372.0
     },
     {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-05T18:13:53+00:00",
-      "ts": 1796494433.0
-    },
-    {
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs...",
@@ -2470,34 +2725,6 @@
       "relevance": 50,
       "date": "2026-12-05T09:00:00+00:00",
       "ts": 1796461200.0
-    },
-    {
-      "title": "StepFun Opens StepThesis Research Support Program on Its Open Platform",
-      "link": "https://pandaily.com/stepfun-stepthesis-research-support-program-open-platform",
-      "summary": "StepFun opened StepThesis on its open platform: exclusive Step-series API quota, ecosystem resources, and priority previews for accepted researchers—not a new weight release.",
-      "source": "Pandaily",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 58,
-      "date": "2026-12-05T07:38:51+00:00",
-      "ts": 1796456331.0
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-04T18:48:52+00:00",
-      "ts": 1796410132.0
     },
     {
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -2694,50 +2921,6 @@
       "ts": 1796368258.0
     },
     {
-      "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
-      "link": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
-      "summary": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation.",
-      "source": "Analytics India",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 57,
-      "date": "2026-12-04T06:00:12+00:00",
-      "ts": 1796364012.0
-    },
-    {
-      "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
-      "link": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
-      "summary": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX.",
-      "source": "Analytics India",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "biomedica",
-        "modelos"
-      ],
-      "relevance": 69,
-      "date": "2026-12-04T05:39:56+00:00",
-      "ts": 1796362796.0
-    },
-    {
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first...",
-      "source": "MarkTechPost",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 71,
-      "date": "2026-12-04T05:28:03+00:00",
-      "ts": 1796362083.0
-    },
-    {
       "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
       "link": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
       "summary": "DeepSeek, the Chinese start-up whose freely available models shook up the global artificial intelligence race, has signalled it may keep its most powerful future systems under lock and key. In a landmark safety policy published late on Thursday, the Hangzhou-based developer laid out a three-tier framework that imposed...",
@@ -2866,20 +3049,6 @@
       "ts": 1796317860.0
     },
     {
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 45,
-      "date": "2026-12-03T16:11:33+00:00",
-      "ts": 1796314293.0
-    },
-    {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of...",
@@ -2989,18 +3158,6 @@
       "relevance": 22,
       "date": "2026-12-03T09:00:00+00:00",
       "ts": 1796288400.0
-    },
-    {
-      "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
-      "link": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
-      "summary": "Several prominent Chinese figures in artificial intelligence have cautioned against China slowing down its AI industry unnecessarily, in a rebuke to calls from the heads of OpenAI and Anthropic to “pace” frontier AI development. The comments – made at the International AI Cooperation and Governance Forum in Hong Kong...",
-      "source": "SCMP Tech",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 41,
-      "date": "2026-12-03T01:30:15+00:00",
-      "ts": 1796261415.0
     },
     {
       "title": "FastFrames: Video Generation at Interactive Latency",
@@ -3237,21 +3394,6 @@
       "relevance": 69,
       "date": "2026-12-01T18:00:22+00:00",
       "ts": 1796148022.0
-    },
-    {
-      "title": "Physics-Guided AI for 6G: Training Models and Serving Users on the Same Spectrum",
-      "link": "https://techblog.comsoc.org/2026/12/01/physics-guided-ai-for-6g-training-models-and-serving-users-on-the-same-spectrum/",
-      "summary": "Introduction: Wireless networks may soon carry AI model training instructions alongside ordinary customer traffic, on the same spectrum. Today’s networks treat those as separate jobs. Voice, video and data share the radio, while AI training runs in data centers. Edge AI changes that, because devices such as phones,...",
-      "source": "IEEE ComSoc Tech Blog",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "telecom",
-        "modelos"
-      ],
-      "relevance": 45,
-      "date": "2026-12-01T16:49:32+00:00",
-      "ts": 1796143772.0
     },
     {
       "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -3617,32 +3759,6 @@
       "ts": 1795536000.0
     },
     {
-      "title": "China’s Z.ai ‘aggressively’ using looped transformer method to improve AI models",
-      "link": "https://www.scmp.com/tech/big-tech/article/3375517/chinas-zai-aggressively-using-looped-transformer-method-improve-ai-models",
-      "summary": "Chinese artificial intelligence company Z.ai has credited an emerging technique – one that has drawn scrutiny from AI safety researchers – with helping its newly released flagship model achieve significant performance gains over its predecessor while improving computational efficiency. The release marks the first time...",
-      "source": "SCMP Big Tech",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 61,
-      "date": "2026-11-24T02:30:08+00:00",
-      "ts": 1795487408.0
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "source": "OpenAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 69,
-      "date": "2026-11-24T00:00:00+00:00",
-      "ts": 1795478400.0
-    },
-    {
       "title": "Supercharging transformer residual connections",
       "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "summary": "Algorithms & Theory",
@@ -3914,20 +4030,6 @@
       "ts": 1794937500.0
     },
     {
-      "title": "Put Gemini to work for you",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-      "source": "Google AI / DeepMind",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 48,
-      "date": "2026-11-17T17:00:00+00:00",
-      "ts": 1794934800.0
-    },
-    {
       "title": "Nokia, Telia and Nscale to lead AI Gigafactory Northern consortium",
       "link": "https://totaltele.com/nokia-telia-and-nscale-to-lead-ai-gigafactory-northern-consortium/",
       "summary": "Nokia, Nscale, Skeleton Technologies, Telia and Verda have announced a new partnership to jointly develop federated AI infrastructure cross the Baltic and Nordic states. The post Nokia, Telia and Nscale to lead AI Gigafactory Northern consortium appeared first on Total Telecom .",
@@ -3955,20 +4057,6 @@
       "relevance": 56,
       "date": "2026-11-16T17:01:35+00:00",
       "ts": 1794848495.0
-    },
-    {
-      "title": "Broadening access to AI for scientists",
-      "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "source": "OpenAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 69,
-      "date": "2026-11-16T17:00:00+00:00",
-      "ts": 1794848400.0
     },
     {
       "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
@@ -4146,18 +4234,6 @@
       "relevance": 61,
       "date": "2026-11-12T05:00:00+00:00",
       "ts": 1794459600.0
-    },
-    {
-      "title": "Theoretical Limits of Language Model Alignment",
-      "link": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
-      "summary": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of-NNN alignment, which selects...",
-      "source": "Apple ML Research",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 58,
-      "date": "2026-11-12T00:00:00+00:00",
-      "ts": 1794441600.0
     },
     {
       "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
