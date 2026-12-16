@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T08:15:51.633214+00:00",
-  "count": 307,
-  "china_count": 68,
+  "generated_at": "2026-12-16T20:36:13.555866+00:00",
+  "count": 294,
+  "china_count": 55,
   "topic_counts": {
     "humanoides": 9,
-    "modelos": 209,
-    "agentes": 65,
-    "biomedica": 9,
-    "defesa": 14,
+    "modelos": 194,
+    "agentes": 58,
+    "biomedica": 11,
+    "defesa": 15,
     "telecom": 18
   },
   "sources": [
     {
       "source": "OpenAI",
-      "status": "ok (1470 itens)",
+      "status": "ok (1472 itens)",
       "kept": 12
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "source": "Hugging Face",
-      "status": "ok (939 itens)",
+      "status": "ok (941 itens)",
       "kept": 12
     },
     {
@@ -124,7 +124,7 @@
     {
       "source": "KDnuggets",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 6
     },
     {
       "source": "TechXplore (IA/ML)",
@@ -139,7 +139,7 @@
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 4
+      "kept": 1
     },
     {
       "source": "Ars Technica",
@@ -149,7 +149,7 @@
     {
       "source": "The Verge AI",
       "status": "ok (10 itens)",
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Wired AI",
@@ -178,8 +178,8 @@
     },
     {
       "source": "Don't Worry About the Vase",
-      "status": "ok (20 itens)",
-      "kept": 2
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "Quanta (CS/IA)",
@@ -203,13 +203,13 @@
     },
     {
       "source": "ChinAI (Jeff Ding)",
-      "status": "ok (20 itens)",
-      "kept": 3
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "Recode China AI",
-      "status": "ok (20 itens)",
-      "kept": 8
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "Pandaily",
@@ -229,7 +229,7 @@
     {
       "source": "SCMP Tech",
       "status": "ok (50 itens)",
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "SCMP Big Tech",
@@ -308,8 +308,8 @@
     },
     {
       "source": "The Robot Report",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (15 itens)",
+      "kept": 1
     },
     {
       "source": "IEEE Spectrum Robotica",
@@ -334,7 +334,7 @@
     {
       "source": "STAT News",
       "status": "ok (20 itens)",
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "Medical Xpress",
@@ -429,9 +429,23 @@
   ],
   "items": [
     {
-      "title": "OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks",
-      "link": "https://dailyai.com/2026/12/openai-gpt-6-cyber-dynamic-exploit-nginx/",
-      "summary": "OpenAI says GPT-6 Cyber adapted an NGINX exploit on the fly and got code execution where a pre-written exploit failed every time. The post OpenAI’s GPT-6 Cyber rewrites its exploit while it attacks appeared first on DailyAI .",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 57,
+      "date": "2026-12-16T20:00:42+00:00",
+      "ts": 1797451242.0
+    },
+    {
+      "title": "Google to pay $1bn after FTC says it pushed Gemini on children",
+      "link": "https://dailyai.com/2026/12/google-ftc-1-billion-coppa-gemini-children/",
+      "summary": "Google will pay a record COPPA penalty and must offer under-13s a version of Search with no AI chatbot. The post Google to pay $1bn after FTC says it pushed Gemini on children appeared first on DailyAI .",
       "source": "DailyAI",
       "region": "global",
       "category": "modelo",
@@ -439,23 +453,394 @@
         "modelos"
       ],
       "relevance": 51,
-      "date": "2026-12-16T08:03:25+00:00",
-      "ts": 1797408205.0
+      "date": "2026-12-16T19:03:45+00:00",
+      "ts": 1797447825.0
     },
     {
-      "title": "Gemini’s computer use goes free, but not in the UK or Europe",
-      "link": "https://dailyai.com/2026/12/gemini-computer-use-free-not-uk-europe/",
-      "summary": "Google has made Gemini’s computer use free in its desktop app in the US, India, Japan and South Korea. It’s the fourth agent launch in a week to skip the UK and Europe. The post Gemini’s computer use goes free, but not in the UK or Europe appeared first on DailyAI .",
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 69,
+      "date": "2026-12-16T19:02:15+00:00",
+      "ts": 1797447735.0
+    },
+    {
+      "title": "STAT+: Were your 2026 health AI predictions right?",
+      "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+      "source": "STAT News",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 22,
+      "date": "2026-12-16T18:26:10+00:00",
+      "ts": 1797445570.0
+    },
+    {
+      "title": "Google’s Gemini Titanium found 100+ zero-days in 48 hours",
+      "link": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/",
+      "summary": "Google DeepMind’s new cyber model is limited to vetted defenders. Testers found over 100 zero-days in two days. The post Google’s Gemini Titanium found 100+ zero-days in 48 hours appeared first on DailyAI .",
       "source": "DailyAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 58,
+      "date": "2026-12-16T18:04:42+00:00",
+      "ts": 1797444282.0
+    },
+    {
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 42,
+      "date": "2026-12-16T17:18:58+00:00",
+      "ts": 1797441538.0
+    },
+    {
+      "title": "Bots made 60% of web page requests in 2026, Cloudflare says",
+      "link": "https://dailyai.com/2026/12/cloudflare-radar-2026-bots-60-percent-claude-ai-agents/",
+      "summary": "Cloudflare’s 2026 review: bots now outnumber people on the web, and Claude leads AI agent traffic. The post Bots made 60% of web page requests in 2026, Cloudflare says appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 43,
+      "date": "2026-12-16T17:03:04+00:00",
+      "ts": 1797440584.0
+    },
+    {
+      "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
+      "link": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html",
+      "summary": "Researchers at the University of Tennessee, Knoxville, and their collaborators have developed a new artificial intelligence framework, GeoWind2Plan, that quickly predicts average wind patterns around buildings and uses those predictions to help drones plan flights that consume less energy and increase the efficiency...",
+      "source": "TechXplore (IA/ML)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "defesa"
+      ],
+      "relevance": 49,
+      "date": "2026-12-16T16:20:06+00:00",
+      "ts": 1797438006.0
+    },
+    {
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+      "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. Its decision to...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 35,
+      "date": "2026-12-16T16:19:42+00:00",
+      "ts": 1797437982.0
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "source": "Google AI / DeepMind",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 54,
+      "date": "2026-12-16T16:00:00+00:00",
+      "ts": 1797436800.0
+    },
+    {
+      "title": "A new way to transfer knowledge between AI models by guiding learning priorities",
+      "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
+      "summary": "Researchers at Kumamoto University have developed a new method to improve how artificial intelligence (AI) learns from data, particularly when that data contains errors or misleading information. The approach, called Reference-Guided Training (RG), uses comparisons with a reference model to identify which examples may...",
+      "source": "TechXplore (IA/ML)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 58,
+      "date": "2026-12-16T15:40:10+00:00",
+      "ts": 1797435610.0
+    },
+    {
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-16T15:27:54+00:00",
+      "ts": 1797434874.0
+    },
+    {
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons,...",
+      "source": "The Guardian (IA)",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 40,
+      "date": "2026-12-16T15:25:57+00:00",
+      "ts": 1797434757.0
+    },
+    {
+      "title": "OpenAI says its heaviest business users now run 8x ahead of the rest",
+      "link": "https://dailyai.com/2026/12/openai-enterprise-signals-frontier-firms-agents-76-percent/",
+      "summary": "Agents made up 76% of enterprise output tokens in November, and the leaders are pulling away. The post OpenAI says its heaviest business users now run 8x ahead of the rest appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 42,
+      "date": "2026-12-16T15:03:37+00:00",
+      "ts": 1797433417.0
+    },
+    {
+      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+      "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+      "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the share is rising. The...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 49,
+      "date": "2026-12-16T15:03:16+00:00",
+      "ts": 1797433396.0
+    },
+    {
+      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+      "link": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+      "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
+      "source": "KDnuggets",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 45,
+      "date": "2026-12-16T15:00:00+00:00",
+      "ts": 1797433200.0
+    },
+    {
+      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "link": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+      "summary": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder .",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 41,
+      "date": "2026-12-16T14:03:42+00:00",
+      "ts": 1797429822.0
+    },
+    {
+      "title": "FBA rebrands as Fiber Infrastructure Association, marking AI era",
+      "link": "https://www.lightreading.com/fttx/fba-rebrands-as-fiber-infrastructure-association-marking-ai-era",
+      "summary": "Highlighting fiber's role as 'critical infrastructure for the AI economy,' the Fiber Broadband Association is relaunching as Fiber Infrastructure Association. Former FCC Chief of Staff Narda Jones to join as chief policy officer.",
+      "source": "Light Reading",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "telecom",
+        "modelos"
+      ],
+      "relevance": 35,
+      "date": "2026-12-16T14:01:00+00:00",
+      "ts": 1797429660.0
+    },
+    {
+      "title": "US breaks cover with Elite 8 defence revolution",
+      "link": "https://www.army-technology.com/features/us-breaks-cover-with-elite-8-defence-revolution/",
+      "summary": "The US has set out eight distinct lines of spending into autonomous technologies to reinvent military procurement and battlefield operations.",
+      "source": "Army Technology",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "defesa"
+      ],
+      "relevance": 22,
+      "date": "2026-12-16T13:17:12+00:00",
+      "ts": 1797427032.0
+    },
+    {
+      "title": "Four US states sue AI labs to halt frontier model training",
+      "link": "https://dailyai.com/2026/12/states-sue-openai-anthropic-google-meta-halt-frontier-ai/",
+      "summary": "Four state attorneys general want a federal judge to stop OpenAI, Anthropic, Google, Meta and others building new frontier models until they’re proven safe. The post Four US states sue AI labs to halt frontier model training appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 54,
+      "date": "2026-12-16T13:04:30+00:00",
+      "ts": 1797426270.0
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and...",
+      "source": "The Verge AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 57,
+      "date": "2026-12-16T13:00:00+00:00",
+      "ts": 1797426000.0
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source": "Ars Technica",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 57,
+      "date": "2026-12-16T12:15:53+00:00",
+      "ts": 1797423353.0
+    },
+    {
+      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+      "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+      "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 74,
+      "date": "2026-12-16T11:42:54+00:00",
+      "ts": 1797421374.0
+    },
+    {
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
       "region": "global",
       "category": "modelo",
       "topics": [
         "agentes",
         "modelos"
       ],
+      "relevance": 68,
+      "date": "2026-12-16T11:04:07+00:00",
+      "ts": 1797419047.0
+    },
+    {
+      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+      "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+      "source": "STAT News",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "biomedica",
+        "modelos"
+      ],
+      "relevance": 47,
+      "date": "2026-12-16T09:30:00+00:00",
+      "ts": 1797413400.0
+    },
+    {
+      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+      "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+      "source": "STAT News",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 22,
+      "date": "2026-12-16T09:30:00+00:00",
+      "ts": 1797413400.0
+    },
+    {
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services,...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 45,
+      "date": "2026-12-16T09:08:30+00:00",
+      "ts": 1797412110.0
+    },
+    {
+      "title": "Nvidia Pauses Some China AI Chip Shipments While Releasing Its Open Nemotron 3.5 Decision Model",
+      "link": "https://theaiinsider.tech/2026/12/16/nvidia-pauses-some-china-ai-chip-shipments-while-releasing-its-open-nemotron-3-5-decision-model/",
+      "summary": "Nvidia has paused shipments of some of its AI chips to China, even though current U.S. export-control laws allow it to sell them, Reuters reported, citing anonymous sources. The same week, the chipmaker entered the fast-growing decision model market with Nemotron 3.5 Decision, an open-weight model built for AI agents....",
+      "source": "The AI Insider",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
       "relevance": 64,
-      "date": "2026-12-16T07:03:23+00:00",
-      "ts": 1797404603.0
+      "date": "2026-12-16T08:37:24+00:00",
+      "ts": 1797410244.0
+    },
+    {
+      "title": "Y Combinator Backs Gojiberry With $4M Seed Round for Its AI Sales Agent",
+      "link": "https://theaiinsider.tech/2026/12/16/y-combinator-backs-gojiberry-with-4m-seed-round-for-its-ai-sales-agent/",
+      "summary": "French-founded startup Gojiberry has secured $4 million in seed funding from investors including Y Combinator and Rebel Fund, with Amino Capital, TRAC and MA7 Ventures also taking part. The company builds an AI sales agent that gives small B2B teams prospecting tools that used to require a complex tech stack, a lot of...",
+      "source": "The AI Insider",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-16T08:20:21+00:00",
+      "ts": 1797409221.0
+    },
+    {
+      "title": "Anthropic Brings AI-Built Custom Widgets to Claude on iOS and Android",
+      "link": "https://theaiinsider.tech/2026/12/16/anthropic-brings-ai-built-custom-widgets-to-claude-on-ios-and-android/",
+      "summary": "Anthropic added a feature to Claude on Tuesday that lets users build custom home screen widgets for iOS and Android devices just by describing what they want. The widgets are small apps that run on the device itself, so they never have to go through an app store. Once Claude has made a widget, it […]",
+      "source": "The AI Insider",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 51,
+      "date": "2026-12-16T08:07:13+00:00",
+      "ts": 1797408433.0
     },
     {
       "title": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
@@ -1352,63 +1737,6 @@
       "ts": 1797362576.0
     },
     {
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 62,
-      "date": "2026-12-15T19:20:13+00:00",
-      "ts": 1797362413.0
-    },
-    {
-      "title": "Russian recruiters used Claude to lure African men into the war",
-      "link": "https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/",
-      "summary": "Anthropic, OpenAI and Meta say a Moscow front company used their tools to lure job-seekers from Africa and beyond into Russia’s army, with Claude running its back office. The post Russian recruiters used Claude to lure African men into the war appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-12-15T19:03:42+00:00",
-      "ts": 1797361422.0
-    },
-    {
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's...",
-      "source": "The Decoder",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 71,
-      "date": "2026-12-15T18:47:30+00:00",
-      "ts": 1797360450.0
-    },
-    {
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-      "source": "The Verge AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 49,
-      "date": "2026-12-15T18:46:25+00:00",
-      "ts": 1797360385.0
-    },
-    {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "summary": "",
@@ -1452,20 +1780,6 @@
       "ts": 1797356822.0
     },
     {
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-15T17:31:38+00:00",
-      "ts": 1797355898.0
-    },
-    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
@@ -1478,34 +1792,6 @@
       "relevance": 60,
       "date": "2026-12-15T17:30:00+00:00",
       "ts": 1797355800.0
-    },
-    {
-      "title": "The New York Times will let Google train AI on its journalism",
-      "link": "https://dailyai.com/2026/12/new-york-times-google-ai-licensing-deal/",
-      "summary": "The Times is suing OpenAI, Microsoft, Perplexity and Grok’s owner. Google gets a paid licence to summarise its articles and train models on them. The post The New York Times will let Google train AI on its journalism appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 53,
-      "date": "2026-12-15T17:03:37+00:00",
-      "ts": 1797354217.0
-    },
-    {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that...",
-      "source": "The Verge AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 62,
-      "date": "2026-12-15T16:30:00+00:00",
-      "ts": 1797352200.0
     },
     {
       "title": "Google lança agente de IA para competir com Muse, da Meta",
@@ -1581,49 +1867,6 @@
       "ts": 1797345604.0
     },
     {
-      "title": "Anthropic now runs about 8 AI agents for every employee",
-      "link": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/",
-      "summary": "Anthropic says 43,000 Claude agents now work alongside its 5,300 staff, writing most of its code. One agent team asked for permission 61,435 times in a day. The post Anthropic now runs about 8 AI agents for every employee appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-15T14:03:55+00:00",
-      "ts": 1797343435.0
-    },
-    {
-      "title": "Swipe, don't calculate: Machines learn expert intuition from simple comparisons",
-      "link": "https://techxplore.com/news/2026-12-swipe-dont-machines-expert-intuition.html",
-      "summary": "While Silicon Valley works feverishly on \"alignment\" to bring AI models into line with human values, the automation of highly complex facilities raises a question of its own: How do you teach an autonomous machine to act as an experienced expert would? Experience is hard to squeeze into simple formulas.",
-      "source": "TechXplore (IA/ML)",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-15T13:40:01+00:00",
-      "ts": 1797342001.0
-    },
-    {
-      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 57,
-      "date": "2026-12-15T13:13:57+00:00",
-      "ts": 1797340437.0
-    },
-    {
       "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
       "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
       "summary": "A Chinese doctoral student’s claim to have “completely solved” the problem of how to develop an alternative AI architecture has sparked worldwide excitement and scepticism – and even drawn a response from the framework’s creator, Turing Award winner Yann LeCun. Sun Junhan, a research student at Zhejiang University,...",
@@ -1667,32 +1910,6 @@
       "ts": 1797337334.0
     },
     {
-      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-      "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 45,
-      "date": "2026-12-15T12:11:59+00:00",
-      "ts": 1797336719.0
-    },
-    {
-      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-      "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-      "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
-      "source": "The Decoder",
-      "region": "china",
-      "category": "geral",
-      "topics": [],
-      "relevance": 22,
-      "date": "2026-12-15T12:10:55+00:00",
-      "ts": 1797336655.0
-    },
-    {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "summary": "+ a constant acceleration in local model adoption across 2026.",
@@ -1705,33 +1922,6 @@
       "relevance": 25,
       "date": "2026-12-15T12:02:51+00:00",
       "ts": 1797336171.0
-    },
-    {
-      "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-      "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
-      "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units....",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 29,
-      "date": "2026-12-15T11:55:06+00:00",
-      "ts": 1797335706.0
-    },
-    {
-      "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-      "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-      "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 47,
-      "date": "2026-12-15T11:45:18+00:00",
-      "ts": 1797335118.0
     },
     {
       "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
@@ -1763,6 +1953,18 @@
       "ts": 1797332409.0
     },
     {
+      "title": "Sarvam Has Startup Founders’ Attention. Keeping Them is the Real Test",
+      "link": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
+      "summary": "From financial research to archival digitisation and devotional services, Indian startups are integrating Sarvam's AI models, giving it a steady base to build",
+      "source": "Analytics India",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 43,
+      "date": "2026-12-15T10:30:00+00:00",
+      "ts": 1797330600.0
+    },
+    {
       "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips",
       "link": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
       "summary": "DeepSeek on Monday released V4.1-Flash-1214, an updated model trained jointly on Nvidia GPUs and Huawei Ascend 950DT chips. The company has switched its website, app and API to the new version, while keeping API access methods and pricing unchanged. Model weights are available on Hugging Face and ModelScope. The...",
@@ -1775,20 +1977,6 @@
       "relevance": 74,
       "date": "2026-12-15T09:07:00+00:00",
       "ts": 1797325620.0
-    },
-    {
-      "title": "Even AI agents get distracted by video games, study finds",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the...",
-      "source": "The Guardian (IA)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 57,
-      "date": "2026-12-15T09:00:16+00:00",
-      "ts": 1797325216.0
     },
     {
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -1917,21 +2105,6 @@
       "ts": 1797277210.0
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 44,
-      "date": "2026-12-14T19:38:11+00:00",
-      "ts": 1797277091.0
-    },
-    {
       "title": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
       "link": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
       "summary": "[Sponsored] A steady flow of big-picture intelligence helps paint a clear picture of what is changing and why it matters.",
@@ -1945,6 +2118,21 @@
       "relevance": 40,
       "date": "2026-12-14T19:20:14+00:00",
       "ts": 1797276014.0
+    },
+    {
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "source": "AWS Machine Learning",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-14T18:44:07+00:00",
+      "ts": 1797273847.0
     },
     {
       "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
@@ -2020,21 +2208,6 @@
       "ts": 1797267604.0
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 61,
-      "date": "2026-12-14T17:00:00+00:00",
-      "ts": 1797267600.0
-    },
-    {
       "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
       "link": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
       "summary": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday. The announcement – which came just hours before the start of a highly anticipated G20 summit in Miami, Florida, where Chinese President Xi...",
@@ -2106,6 +2279,20 @@
       "ts": 1797249601.0
     },
     {
+      "title": "South Korea Rolls Out Nationwide Agentic AI Service for Citizens",
+      "link": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+      "summary": "The service will become available from December 15, giving around 52 million citizens access to AI agents without having to download any third-party apps.",
+      "source": "Analytics India",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 44,
+      "date": "2026-12-14T10:42:16+00:00",
+      "ts": 1797244936.0
+    },
+    {
       "title": "TCS Opens First European Gemini Experience Centre in London",
       "link": "https://analyticsindiamag.com/ai-news/tcs-opens-first-european-gemini-experience-centre-in-london",
       "summary": "The London facility will focus on five industries, including financial services and healthcare, as TCS expands its Google Cloud collaboration in Europe.",
@@ -2118,49 +2305,6 @@
       "relevance": 49,
       "date": "2026-12-14T10:38:23+00:00",
       "ts": 1797244703.0
-    },
-    {
-      "title": "Inco AI Announces $45M Seed Round to Speed Up AI Inference With Agents",
-      "link": "https://theaiinsider.tech/2026/12/14/inco-ai-announces-45m-seed-round-to-speed-up-ai-inference-with-agents/",
-      "summary": "Palo Alto-based Inco AI has closed a $45 million seed round led by B Capital, E14 and Tectonic. The startup runs customers’ AI workloads on its own servers and uses AI agents to make them faster and cheaper. MIT alumni Lucas Liebenwein and Zhijian Liu founded Inco about six months ago. Its platform builds on […]",
-      "source": "The AI Insider",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-14T10:29:25+00:00",
-      "ts": 1797244165.0
-    },
-    {
-      "title": "White Circle Raises $60M Series A to Build a Control Layer for AI Agents",
-      "link": "https://theaiinsider.tech/2026/12/14/white-circle-raises-60m-series-a-to-build-a-control-layer-for-ai-agents/",
-      "summary": "AI safety research lab and control platform White Circle has closed a $60 million Series A round at a headline valuation of $500 million. DST Global Partners led the round, with BOND and QuantumLight joining and existing backers including SV Angel and BoxGroup returning. The round comes less than seven months after...",
-      "source": "The AI Insider",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 41,
-      "date": "2026-12-14T10:21:04+00:00",
-      "ts": 1797243664.0
-    },
-    {
-      "title": "Anthropic Opens Claude Explore Page for Sharing Artifacts and Publishes Survey of Nearly 500,000 Users",
-      "link": "https://theaiinsider.tech/2026/12/14/anthropic-opens-claude-explore-page-for-sharing-artifacts-and-publishes-survey-of-nearly-500000-users/",
-      "summary": "Anthropic made two moves this week focused on how people use Claude. It introduced a page for discovering and reusing work made with the chatbot, and it published one of the largest studies yet of how AI is affecting people’s lives. The new Claude Explore page lets users find artifacts made by their colleagues and […]",
-      "source": "The AI Insider",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-14T10:01:48+00:00",
-      "ts": 1797242508.0
     },
     {
       "title": "BAIR at CDC 2026",
@@ -2201,20 +2345,6 @@
       "ts": 1797200211.0
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-13T19:33:17+00:00",
-      "ts": 1797190397.0
-    },
-    {
       "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
       "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
       "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
@@ -2227,34 +2357,6 @@
       "relevance": 62,
       "date": "2026-12-13T16:54:20+00:00",
       "ts": 1797180860.0
-    },
-    {
-      "title": "Risk Rises For Anthropic’s Model 7",
-      "link": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-      "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
-      "source": "Don't Worry About the Vase",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 44,
-      "date": "2026-12-13T13:31:37+00:00",
-      "ts": 1797168697.0
-    },
-    {
-      "title": "🗞️DeepSeek Eyes $250B IPO, OpenAI’s Chinese Subsidiary, and Alibaba Doubles Down on Enterprise AI",
-      "link": "https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese",
-      "summary": "China AI Weekly Digest (Dec 6, 2026-Dec 12, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 55,
-      "date": "2026-12-13T12:15:38+00:00",
-      "ts": 1797164138.0
     },
     {
       "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
@@ -2271,21 +2373,6 @@
       "ts": 1797161252.0
     },
     {
-      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-      "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-      "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared...",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "biomedica",
-        "modelos"
-      ],
-      "relevance": 50,
-      "date": "2026-12-13T10:25:40+00:00",
-      "ts": 1797157540.0
-    },
-    {
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow...",
@@ -2296,20 +2383,6 @@
       "relevance": 59,
       "date": "2026-12-13T09:00:00+00:00",
       "ts": 1797152400.0
-    },
-    {
-      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 66,
-      "date": "2026-12-13T03:17:46+00:00",
-      "ts": 1797131866.0
     },
     {
       "title": "What the IEEE 802.3dj Standard and 1.6TbE Mean for High-Speed LANs and InfiniBand",
@@ -2353,18 +2426,19 @@
       "ts": 1797078088.0
     },
     {
-      "title": "OpenAI launches new model amid growing calls to slow AI race",
-      "link": "https://techxplore.com/news/2026-12-openai-ai.html",
-      "summary": "ChatGPT maker OpenAI on Friday released a new model the company says is more efficient at many types of tasks while also prioritizing safety, as pressure mounts for the industry to slow down development.",
-      "source": "TechXplore (IA/ML)",
+      "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
+      "link": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+      "summary": "The AWS-based demonstrator draws on government health plan data and market signals to help insurers assess rival products and prepare bids.",
+      "source": "Analytics India",
       "region": "global",
-      "category": "modelo",
+      "category": "pesquisa",
       "topics": [
-        "modelos"
+        "agentes",
+        "biomedica"
       ],
-      "relevance": 64,
-      "date": "2026-12-12T09:25:49+00:00",
-      "ts": 1797067549.0
+      "relevance": 46,
+      "date": "2026-12-12T02:16:30+00:00",
+      "ts": 1797041790.0
     },
     {
       "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -2380,6 +2454,20 @@
       "relevance": 34,
       "date": "2026-12-12T02:01:21+00:00",
       "ts": 1797040881.0
+    },
+    {
+      "title": "The hidden data problem holding back physical AI",
+      "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "source": "The Robot Report",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "humanoides"
+      ],
+      "relevance": 30,
+      "date": "2026-12-11T22:37:08+00:00",
+      "ts": 1797028628.0
     },
     {
       "title": "GPT-6.3 Astra",
@@ -2567,20 +2655,6 @@
       "ts": 1796992211.0
     },
     {
-      "title": "OpenAI Drives Hardware Push Into Shanghai With New Supply Chain Entity",
-      "link": "https://analyticsindiamag.com/ai-news/openai-anchors-its-hardware-push-in-shanghai-with-new-supply-chain-entity",
-      "summary": "Backed by around $74,864.3 in capital, OAI International’s Aolian unit will oversee engineering and device sales marking a local operations base, not a ChatGPT",
-      "source": "Analytics India",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 54,
-      "date": "2026-12-11T12:05:54+00:00",
-      "ts": 1796990754.0
-    },
-    {
       "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
       "link": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
       "summary": "Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB. The post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science .",
@@ -2593,20 +2667,6 @@
       "relevance": 48,
       "date": "2026-12-11T12:00:00+00:00",
       "ts": 1796990400.0
-    },
-    {
-      "title": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains",
-      "link": "https://analyticsindiamag.com/ai-news/godaddy-launches-connected-app-in-google-gemini-suggesting-domain-names",
-      "summary": "Domain registrar GoDaddy has launched a connected app in Google's Gemini that suggests domain names and checks availability in real-time.",
-      "source": "Analytics India",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 57,
-      "date": "2026-12-11T08:37:09+00:00",
-      "ts": 1796978229.0
     },
     {
       "title": "Kimi reportedly prepares first Flash model with support for Chinese chips",
@@ -2636,21 +2696,6 @@
       "relevance": 47,
       "date": "2026-12-11T08:00:10+00:00",
       "ts": 1796976010.0
-    },
-    {
-      "title": "OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours",
-      "link": "https://analyticsindiamag.com/ai-news/openais-gpt-62-astra-cuts-molecular-structure-analysis-from-weeks-to-hours",
-      "summary": "OpenAI said faster molecular structure analysis could help scientists understand how drugs bind to proteins and how molecules interact inside cells.",
-      "source": "Analytics India",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "biomedica",
-        "modelos"
-      ],
-      "relevance": 55,
-      "date": "2026-12-11T06:55:15+00:00",
-      "ts": 1796972115.0
     },
     {
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -2750,6 +2795,20 @@
       "relevance": 67,
       "date": "2026-12-10T15:00:00+00:00",
       "ts": 1796914800.0
+    },
+    {
+      "title": "Samsung, KT and SK Telecom Put AI-RAN Private 5G to Work at a Shipyard and a Petrochemical Plant",
+      "link": "https://tecknexus.com/samsung-kt-sk-telecom-ai-ran-private-5g-robots/",
+      "summary": "Samsung has deployed AI-RAN private 5G networks with KT at HD Hyundai Samho's shipyard and with SK Telecom at SK Incheon Petrochem, completing robot integration in November 2026. TeckNexus explains what was built, how the network now helps direct robot patrols, what is completed versus planned, and what to watch as...",
+      "source": "TeckNexus",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "telecom"
+      ],
+      "relevance": 29,
+      "date": "2026-12-10T14:46:33+00:00",
+      "ts": 1796913993.0
     },
     {
       "title": "A day with Meta’s Muse: personal AI agent has promise, but at a privacy price",
@@ -2938,46 +2997,6 @@
       "ts": 1796839182.0
     },
     {
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
-      "source": "AWS Machine Learning",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 47,
-      "date": "2026-12-09T17:59:36+00:00",
-      "ts": 1796839176.0
-    },
-    {
-      "title": "Pilotless Black Hawk completes autonomous mission in US Army test",
-      "link": "https://www.army-technology.com/news/us-army-blackhawk-autonomous-test/",
-      "summary": "A Black Hawk helicopter equipped with an autonomous control system completed a pilotless flight at Redstone Arsenal in Alabama.",
-      "source": "Army Technology",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "defesa"
-      ],
-      "relevance": 28,
-      "date": "2026-12-09T17:42:56+00:00",
-      "ts": 1796838176.0
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "source": "Google AI / DeepMind",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 41,
-      "date": "2026-12-09T17:00:00+00:00",
-      "ts": 1796835600.0
-    },
-    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous...",
@@ -2995,13 +3014,13 @@
       "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
       "link": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
       "summary": "A major Chinese artificial intelligence start-up has closed the gap with top US firms on offensive cyber capabilities, raising fresh security concerns over the spread of freely downloadable hacking tools, according to British government researchers. Moonshot AI’s Kimi K3.1 Pro matched the performance of Anthropic’s...",
-      "source": "SCMP Tech",
+      "source": "SCMP Big Tech",
       "region": "china",
       "category": "modelo",
       "topics": [
         "modelos"
       ],
-      "relevance": 65,
+      "relevance": 67,
       "date": "2026-12-09T13:30:08+00:00",
       "ts": 1796823008.0
     },
@@ -3190,63 +3209,6 @@
       "ts": 1796690964.0
     },
     {
-      "title": "Generative AI Companies in Telecom: The Model Builders, Vendors and Operators Shaping Telco AI",
-      "link": "https://tecknexus.com/generative-ai-companies-in-telecom/",
-      "summary": "Who is building generative AI for telecom in 2026? TeckNexus profiles the telco-specific models from AT&T, Nvidia, SoftBank and SK Telecom, the AI platform providers, Ericsson, Nokia and Cisco, Amdocs and other OSS/BSS vendors, system integrators and the operators training their own models. TeckNexus - INTELLIGENCE...",
-      "source": "TeckNexus",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "telecom",
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-12-07T18:52:41+00:00",
-      "ts": 1796669561.0
-    },
-    {
-      "title": "Verizon goes on Charm offensive with 5G for Meta's personal AI agent",
-      "link": "https://www.lightreading.com/5g/verizon-goes-on-charm-offensive-with-5g-for-meta-s-personal-ai-agent",
-      "summary": "Verizon provides a year of free 5G as the network partner for Meta's Muse Charm AI agent device and sees it as a sign of what's to come in 6G.",
-      "source": "Light Reading",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes",
-        "telecom"
-      ],
-      "relevance": 44,
-      "date": "2026-12-07T16:00:50+00:00",
-      "ts": 1796659250.0
-    },
-    {
-      "title": "🤖Will Robotics’ ‘ChatGPT Moment’ Come From China?",
-      "link": "https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come",
-      "summary": "China dominates humanoid robot shipments. Yet despite billions in funding and Unitree’s IPO, frontier US AI models, trade barriers, and limited real-world adoption challenge its global ambitions.",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "humanoides",
-        "modelos"
-      ],
-      "relevance": 68,
-      "date": "2026-12-07T13:10:30+00:00",
-      "ts": 1796649030.0
-    },
-    {
-      "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
-      "link": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
-      "summary": "Greetings from a world where…",
-      "source": "ChinAI (Jeff Ding)",
-      "region": "china",
-      "category": "geral",
-      "topics": [],
-      "relevance": 24,
-      "date": "2026-12-07T12:21:30+00:00",
-      "ts": 1796646090.0
-    },
-    {
       "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
       "link": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
       "summary": "Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items. The post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards Data Science .",
@@ -3288,20 +3250,6 @@
       "relevance": 59,
       "date": "2026-12-06T15:00:00+00:00",
       "ts": 1796569200.0
-    },
-    {
-      "title": "🗞️DeepSeek Pulls Safety Report, MiniMax’s M4, and Chinese Companies Pivot to Domestic Chips",
-      "link": "https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs",
-      "summary": "China AI Weekly Digest (Nov 30, 2026-December 5, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 63,
-      "date": "2026-12-06T13:46:26+00:00",
-      "ts": 1796564786.0
     },
     {
       "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
@@ -3574,20 +3522,6 @@
       "ts": 1796241407.0
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "source": "Ars Technica",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 54,
-      "date": "2026-12-02T19:21:36+00:00",
-      "ts": 1796239296.0
-    },
-    {
       "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
       "link": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
       "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay.",
@@ -3815,18 +3749,6 @@
       "ts": 1796048128.0
     },
     {
-      "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-      "link": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-      "summary": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
-      "source": "Don't Worry About the Vase",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 46,
-      "date": "2026-11-30T13:32:04+00:00",
-      "ts": 1796045524.0
-    },
-    {
       "title": "Trusted Autonomous Intervention: IOH showcases digital twin and agentic AI combination",
       "link": "https://totaltele.com/trusted-autonomous-intervention-ioh-showcases-digital-twin-and-agentic-ai-combination/",
       "summary": "Contributed Article IOH and Huawei win the DTW-Asia Moonshot Catalyst for moving network protection from post-alarm/post-event response to risk identification, early intervention and pre-execution validation IOH, Indonesia’s leading digital telecommunications provider, together with Huawei, has been awarded the...",
@@ -3856,21 +3778,6 @@
       "ts": 1796014800.0
     },
     {
-      "title": "🗞️Jensen’s Return, ByteDance’s Agent Push, and MiniMax Under Scrutiny",
-      "link": "https://www.recodechinaai.com/p/jensens-return-bytedances-agent-push",
-      "summary": "China AI Weekly Digest (Nov 21, 2026-Nov 28, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 64,
-      "date": "2026-11-27T13:09:07+00:00",
-      "ts": 1795784947.0
-    },
-    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "summary": "",
@@ -3883,18 +3790,6 @@
       "relevance": 62,
       "date": "2026-11-26T11:37:17+00:00",
       "ts": 1795693037.0
-    },
-    {
-      "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
-      "link": "https://www.scmp.com/tech/big-tech/article/3375902/huawei-advances-home-grown-chip-design-ecosystem-while-eyeing-global-push-rival-nvidia",
-      "summary": "Huawei Technologies and a local software partner claim to have made breakthroughs in domestic chip design tools built around the telecoms equipment giant’s Tau Scaling Law, marking the latest effort to cultivate a self-reliant semiconductor supply chain in China. Hangzhou-based Phlexing Technology said at Huawei’s...",
-      "source": "SCMP Big Tech",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 47,
-      "date": "2026-11-26T09:00:15+00:00",
-      "ts": 1795683615.0
     },
     {
       "title": "Verifiable Social Reasoning for LLM Assistants",
@@ -3967,18 +3862,6 @@
       "ts": 1795478400.0
     },
     {
-      "title": "ChinAI #383: China’s struggling robotics companies",
-      "link": "https://chinai.substack.com/p/chinai-383-chinas-struggling-robotics-e5a",
-      "summary": "Greetings from a world where…",
-      "source": "ChinAI (Jeff Ding)",
-      "region": "china",
-      "category": "geral",
-      "topics": [],
-      "relevance": 24,
-      "date": "2026-11-23T18:02:42+00:00",
-      "ts": 1795456962.0
-    },
-    {
       "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
       "link": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
       "summary": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones. How transparent and regenerative satellite payload architectures differ, and what each choice means for round trip time, link budget,...",
@@ -4031,20 +3914,6 @@
       "relevance": 51,
       "date": "2026-11-23T00:00:00+00:00",
       "ts": 1795392000.0
-    },
-    {
-      "title": "🗞️New Chip Restrictions, DeepSeek’s Funding Ownership, and the Cost of Tencent’s AI Push",
-      "link": "https://www.recodechinaai.com/p/new-chip-restrictions-deepseeks-funding",
-      "summary": "China AI Weekly Digest (Nov 15, 2026-Nov 21, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-11-22T13:33:55+00:00",
-      "ts": 1795354435.0
     },
     {
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
@@ -4311,20 +4180,6 @@
       "ts": 1794787200.0
     },
     {
-      "title": "🗞️Nvidia Without Jensen, Alibaba’s Chip IPO, and Qwen4’s First Look",
-      "link": "https://www.recodechinaai.com/p/nvidia-without-jensen-alibabas-chip",
-      "summary": "China AI Weekly Digest (Nov 8, 2026-Nov 16, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 55,
-      "date": "2026-11-15T13:06:31+00:00",
-      "ts": 1794747991.0
-    },
-    {
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "link": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
       "summary": "The Methods Behind How LLMs Represent Token Positions",
@@ -4556,20 +4411,6 @@
       "ts": 1794232802.0
     },
     {
-      "title": "ChinAI #381: China’s Venture Capital Market is Defying Common Sense",
-      "link": "https://chinai.substack.com/p/chinai-381-chinas-venture-capital",
-      "summary": "A sobering take from a long-time observer of China’s VC industry",
-      "source": "ChinAI (Jeff Ding)",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 34,
-      "date": "2026-11-09T12:12:31+00:00",
-      "ts": 1794226351.0
-    },
-    {
       "title": "BAIR at CoRL 2026",
       "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
       "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including...",
@@ -4580,20 +4421,6 @@
       "relevance": 49,
       "date": "2026-11-09T09:00:00+00:00",
       "ts": 1794214800.0
-    },
-    {
-      "title": "🗞️Apple AI Taps Qwen, Tencent’s Hy4, and China’s AI Chip Squeeze",
-      "link": "https://www.recodechinaai.com/p/apple-ai-taps-qwen-tencents-hy4-and",
-      "summary": "China AI Weekly Digest (Nov 1, 2026-Nov 7, 2026)",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-11-08T15:08:28+00:00",
-      "ts": 1794150508.0
     },
     {
       "title": "Robot Talk Episode 169 – Robot sensing inspired by nature, with Dexter Shepherd",
@@ -4663,20 +4490,6 @@
       "relevance": 44,
       "date": "2026-11-04T16:35:44+00:00",
       "ts": 1793810144.0
-    },
-    {
-      "title": "👧🏻How Chinese AI Found Its Persona",
-      "link": "https://www.recodechinaai.com/p/chinese-ai-has-a-persona",
-      "summary": "As China’s AI industry races to build more powerful models and apps, its companies and users are increasingly giving AI softer, more familiar, and sometimes human-like identities.",
-      "source": "Recode China AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 34,
-      "date": "2026-11-03T15:03:35+00:00",
-      "ts": 1793718215.0
     },
     {
       "title": "Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats",
