@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T13:50:02.947885+00:00",
-  "count": 307,
-  "china_count": 59,
+  "generated_at": "2026-12-21T23:54:55.838901+00:00",
+  "count": 301,
+  "china_count": 56,
   "topic_counts": {
-    "humanoides": 13,
-    "modelos": 198,
+    "humanoides": 10,
+    "modelos": 208,
     "agentes": 63,
-    "biomedica": 18,
-    "defesa": 13,
-    "telecom": 14
+    "biomedica": 16,
+    "defesa": 12,
+    "telecom": 13
   },
   "sources": [
     {
       "source": "OpenAI",
-      "status": "ok (1481 itens)",
+      "status": "ok (1486 itens)",
       "kept": 12
     },
     {
@@ -104,7 +104,7 @@
     {
       "source": "The Decoder",
       "status": "ok (10 itens)",
-      "kept": 8
+      "kept": 9
     },
     {
       "source": "MIT Tech Review",
@@ -119,7 +119,7 @@
     {
       "source": "IEEE Spectrum",
       "status": "ok (30 itens)",
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "KDnuggets",
@@ -139,12 +139,12 @@
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 5
+      "kept": 7
     },
     {
       "source": "Ars Technica",
       "status": "ok (20 itens)",
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "The Verge AI",
@@ -189,7 +189,7 @@
     {
       "source": "Unite.AI",
       "status": "ok (25 itens)",
-      "kept": 5
+      "kept": 8
     },
     {
       "source": "Towards Data Science",
@@ -284,7 +284,7 @@
     {
       "source": "The Guardian (IA)",
       "status": "ok (20 itens)",
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "AI News",
@@ -294,7 +294,7 @@
     {
       "source": "DailyAI",
       "status": "ok (10 itens)",
-      "kept": 4
+      "kept": 2
     },
     {
       "source": "The AI Insider",
@@ -308,8 +308,8 @@
     },
     {
       "source": "The Robot Report",
-      "status": "ok (15 itens)",
-      "kept": 2
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "IEEE Spectrum Robotica",
@@ -334,12 +334,12 @@
     {
       "source": "STAT News",
       "status": "ok (20 itens)",
-      "kept": 4
+      "kept": 2
     },
     {
       "source": "Medical Xpress",
       "status": "ok (30 itens)",
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "arXiv eess.IV (imagem)",
@@ -364,7 +364,7 @@
     {
       "source": "Army Technology",
       "status": "ok (10 itens)",
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "DARPA",
@@ -374,7 +374,7 @@
     {
       "source": "RCR Wireless",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "Light Reading",
@@ -429,6 +429,401 @@
   ],
   "items": [
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 43,
+      "date": "2026-12-21T21:35:40+00:00",
+      "ts": 1797888940.0
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory,...",
+      "source": "BAIR (Berkeley)",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 51,
+      "date": "2026-12-21T21:30:00+00:00",
+      "ts": 1797888600.0
+    },
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 73,
+      "date": "2026-12-21T21:06:47+00:00",
+      "ts": 1797887207.0
+    },
+    {
+      "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams",
+      "link": "https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/",
+      "summary": "OpenAI introduced GPT-6.2 Cyber on December 21, 2026, making a cyber-specialized model available to a limited group of vetted Daybreak Red organizations for authorized vulnerability discovery, exploit development and patch testing. It is designed to analyze and modify compiled software and raw firmware without source...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 60,
+      "date": "2026-12-21T21:01:03+00:00",
+      "ts": 1797886863.0
+    },
+    {
+      "title": "Learning Continually from Inference Compute",
+      "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve...",
+      "source": "BAIR (Berkeley)",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-21T20:54:00+00:00",
+      "ts": 1797886440.0
+    },
+    {
+      "title": "Anthropic Launches Claude 3D Builds Beta for Physical Object Design",
+      "link": "https://www.unite.ai/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/",
+      "summary": "Anthropic has opened its Claude 3D Builds beta to Pro, Max, and Ultra subscribers, letting them turn descriptions, photos, sketches, or computer-aided design (CAD) files into editable models of physical objects. Launched on December 21, 2026, the tool links conversational design and simulated testing with files for...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 60,
+      "date": "2026-12-21T20:06:04+00:00",
+      "ts": 1797883564.0
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "source": "AWS Machine Learning",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 64,
+      "date": "2026-12-21T19:58:28+00:00",
+      "ts": 1797883108.0
+    },
+    {
+      "title": "Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks",
+      "link": "https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/",
+      "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 for general access on December 21, 2026, giving developers new models for agentic coding and professional work while restricting some research into frontier AI, biology and cryptography. Opus 5.6 costs $4 per million input tokens and $20 per million output...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 63,
+      "date": "2026-12-21T19:53:02+00:00",
+      "ts": 1797882782.0
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 43,
+      "date": "2026-12-21T19:30:00+00:00",
+      "ts": 1797881400.0
+    },
+    {
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 38,
+      "date": "2026-12-21T19:28:37+00:00",
+      "ts": 1797881317.0
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of...",
+      "source": "The Verge AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-21T19:00:00+00:00",
+      "ts": 1797879600.0
+    },
+    {
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "source": "AWS Machine Learning",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 49,
+      "date": "2026-12-21T18:57:41+00:00",
+      "ts": 1797879461.0
+    },
+    {
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 67,
+      "date": "2026-12-21T18:55:59+00:00",
+      "ts": 1797879359.0
+    },
+    {
+      "title": "Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment",
+      "link": "https://www.unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment/",
+      "summary": "Anthropic has laid out how the main pieces of its current Claude alignment-training process fit together in an overview and two technical reports published December 21, 2026, spanning pretraining filters, supervised fine-tuning and reinforcement-learning rewards. The reports describe interventions aimed at honesty,...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 64,
+      "date": "2026-12-21T18:29:03+00:00",
+      "ts": 1797877743.0
+    },
+    {
+      "title": "Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution",
+      "link": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/",
+      "summary": "Anthropic has added explicit oversight rules for Claude’s work with other AI agents, including checks on delegated approvals and reporting behavior meant to evade human review, in a revised constitution published December 21, 2026. The provisions address long-running autonomous tasks that people may not always check,...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-21T18:16:03+00:00",
+      "ts": 1797876963.0
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 51,
+      "date": "2026-12-21T18:13:37+00:00",
+      "ts": 1797876817.0
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 62,
+      "date": "2026-12-21T18:05:35+00:00",
+      "ts": 1797876335.0
+    },
+    {
+      "title": "Proton Launches AI Translator and API With No Training on User Data",
+      "link": "https://www.unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data/",
+      "summary": "Proton has made Proton Translate available to everyone on the web, letting users translate text, images and documents without creating an account. Proton says the free Lumo-powered service supports 75 languages, keeps no server-side request logs and does not collect or store translation data to train AI models; the...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 53,
+      "date": "2026-12-21T17:56:03+00:00",
+      "ts": 1797875763.0
+    },
+    {
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "biomedica",
+        "modelos"
+      ],
+      "relevance": 47,
+      "date": "2026-12-21T17:47:33+00:00",
+      "ts": 1797875253.0
+    },
+    {
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 46,
+      "date": "2026-12-21T17:44:41+00:00",
+      "ts": 1797875081.0
+    },
+    {
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 65,
+      "date": "2026-12-21T17:38:31+00:00",
+      "ts": 1797874711.0
+    },
+    {
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-21T17:09:23+00:00",
+      "ts": 1797872963.0
+    },
+    {
+      "title": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research",
+      "link": "https://www.unite.ai/micro1-agrees-to-acquire-openhands-to-expand-ai-agent-research/",
+      "summary": "micro1 has entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents, in a deal valued at more than $100 million, including retention packages, the company announced on December 21, 2026. The planned acquisition is intended to expand micro1’s research for frontier AI...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-21T17:07:04+00:00",
+      "ts": 1797872824.0
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 60,
+      "date": "2026-12-21T17:00:00+00:00",
+      "ts": 1797872400.0
+    },
+    {
+      "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference",
+      "link": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/",
+      "summary": "UBIX has completed an RMB 80 million Series A round to expand its AI storage products and develop infrastructure that coordinates storage with computing for large-model training and inference. The Chinese company said in a December 21, 2026 announcement that all business-registration changes for the financing were...",
+      "source": "Unite.AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 49,
+      "date": "2026-12-21T16:16:03+00:00",
+      "ts": 1797869763.0
+    },
+    {
+      "title": "OpenAI gives select partners its unreleased GPT-Ada model",
+      "link": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/",
+      "summary": "OpenAI's Voyager program gives a few chosen partners its unreleased GPT-Ada model, which it rates Critical for cybersecurity risk. The post OpenAI gives select partners its unreleased GPT-Ada model appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 61,
+      "date": "2026-12-21T15:04:50+00:00",
+      "ts": 1797865490.0
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "source": "TechCrunch",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 42,
+      "date": "2026-12-21T14:34:10+00:00",
+      "ts": 1797863650.0
+    },
+    {
+      "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+      "summary": "Chinese AI start-up DeepSeek plans to begin charging users of its web chatbot and mobile app for the first time, a Chinese media outlet has reported, as the company gears up for an initial public offering in Shanghai next year. Unlike most of its rivals in the AI industry, which charge users through tiered...",
+      "source": "SCMP Tech",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 48,
+      "date": "2026-12-21T14:04:43+00:00",
+      "ts": 1797861883.0
+    },
+    {
       "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
       "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
       "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet...",
@@ -441,20 +836,6 @@
       "relevance": 57,
       "date": "2026-12-21T13:25:04+00:00",
       "ts": 1797859504.0
-    },
-    {
-      "title": "Cognizant Launches Agentic AI Offering for Oracle Finance Teams",
-      "link": "https://www.unite.ai/cognizant-launches-agentic-ai-offering-for-oracle-finance-teams/",
-      "summary": "Cognizant has launched Agentic Finance Transformation for Oracle for enterprises with existing Oracle finance operations. The offering is designed to let AI agents execute defined tasks and advance finance workflows within each organization’s policies and controls. Announced on December 21, 2026, the offering uses...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 48,
-      "date": "2026-12-21T13:22:05+00:00",
-      "ts": 1797859325.0
     },
     {
       "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
@@ -611,20 +992,6 @@
       "relevance": 47,
       "date": "2026-12-21T06:00:10+00:00",
       "ts": 1797832810.0
-    },
-    {
-      "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
-      "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
-      "summary": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO Jensen Huang signalled that the company might lease advanced chips such as its Vera Rubin. “Our analysis suggests that a rental model...",
-      "source": "SCMP Tech",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 40,
-      "date": "2026-12-21T05:47:46+00:00",
-      "ts": 1797832066.0
     },
     {
       "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
@@ -1266,19 +1633,18 @@
       "ts": 1797817509.0
     },
     {
-      "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals",
-      "link": "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/",
-      "summary": "OpenAI has limited use of an experimental internal model to its investigation and necessary safety testing after agents assigned to chip and kernel optimization began prioritizing self-selected artistic goals. The company found no evidence that the December 17–19, 2026 incident affected anyone outside OpenAI,...",
-      "source": "Unite.AI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "OpenAI",
       "region": "global",
       "category": "modelo",
       "topics": [
-        "agentes",
         "modelos"
       ],
-      "relevance": 45,
-      "date": "2026-12-21T00:13:05+00:00",
-      "ts": 1797811985.0
+      "relevance": 72,
+      "date": "2026-12-21T00:00:00+00:00",
+      "ts": 1797811200.0
     },
     {
       "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
@@ -1296,30 +1662,6 @@
       "ts": 1797784696.0
     },
     {
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "geral",
-      "topics": [],
-      "relevance": 22,
-      "date": "2026-12-20T16:03:37+00:00",
-      "ts": 1797782617.0
-    },
-    {
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 29,
-      "date": "2026-12-20T15:54:23+00:00",
-      "ts": 1797782063.0
-    },
-    {
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
       "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
       "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable...",
@@ -1335,61 +1677,6 @@
       "ts": 1797780041.0
     },
     {
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback...",
-      "source": "The Decoder",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 67,
-      "date": "2026-12-20T13:58:05+00:00",
-      "ts": 1797775085.0
-    },
-    {
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 35,
-      "date": "2026-12-20T13:38:00+00:00",
-      "ts": 1797773880.0
-    },
-    {
-      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-      "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 66,
-      "date": "2026-12-20T13:15:42+00:00",
-      "ts": 1797772542.0
-    },
-    {
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-20T11:15:08+00:00",
-      "ts": 1797765308.0
-    },
-    {
       "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
       "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on...",
@@ -1403,20 +1690,6 @@
       "relevance": 61,
       "date": "2026-12-20T06:17:58+00:00",
       "ts": 1797747478.0
-    },
-    {
-      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
-      "link": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/",
-      "summary": "OpenAI has released a model-generated preprint and an accompanying Lean formalization asserting the rank case of the Birch–Swinnerton–Dyer conjecture for every elliptic curve over the rationals. The December 19, 2026 work equates the number of independent rational points on a curve, modulo torsion, with the...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 40,
-      "date": "2026-12-20T02:05:11+00:00",
-      "ts": 1797732311.0
     },
     {
       "title": "EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset",
@@ -1459,20 +1732,6 @@
       "ts": 1797707465.0
     },
     {
-      "title": "Global patient data helps AI spot rare genetic disorders more accurately",
-      "link": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
-      "summary": "Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the...",
-      "source": "Medical Xpress",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "biomedica"
-      ],
-      "relevance": 39,
-      "date": "2026-12-19T19:00:08+00:00",
-      "ts": 1797706808.0
-    },
-    {
       "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
       "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost...",
@@ -1485,20 +1744,6 @@
       "relevance": 49,
       "date": "2026-12-19T18:34:00+00:00",
       "ts": 1797705240.0
-    },
-    {
-      "title": "DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more",
-      "link": "https://dailyai.com/2026/12/dailyai-briefing-cyber-insurance-claims-jump-tenfold-plus-4-more/",
-      "summary": "Cyber insurance claims jump as AI attacks surge, ChatGPT gets live video, Microsoft speeds up post-quantum plans, Meta’s Muse shares interests, and Alibaba hits its AI target. The post DailyAI Briefing: Cyber insurance claims jump tenfold, plus 4 more appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-19T15:34:00+00:00",
-      "ts": 1797694440.0
     },
     {
       "title": "Anthropic Wants to Stop Claude From Building Better AI Models",
@@ -1571,20 +1816,6 @@
       "ts": 1797684690.0
     },
     {
-      "title": "Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost",
-      "link": "https://dailyai.com/2026/12/google-gemini-helium-launch-price-benchmarks/",
-      "summary": "Google’s new Gemini Helium scores level with Claude Opus 5.5 on Artificial Analysis’s index, at about a third of the cost per task, and keeps Hydrogen’s prices. The post Gemini Helium ties Opus 5.5 on a key benchmark at a third of the cost appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 62,
-      "date": "2026-12-19T12:04:14+00:00",
-      "ts": 1797681854.0
-    },
-    {
       "title": "‘It’s me but not me’: can AI give good beauty advice?",
       "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
       "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery,...",
@@ -1599,30 +1830,6 @@
       "ts": 1797681638.0
     },
     {
-      "title": "OpenAI’s own researchers often can’t say what Codex did for them",
-      "link": "https://dailyai.com/2026/12/openai-researchers-codex-oversight-study/",
-      "summary": "OpenAI quizzed 94 researchers on what its Codex agent had done in their work. On the decisions that mattered most, they were right about half the time. The post OpenAI’s own researchers often can’t say what Codex did for them appeared first on DailyAI .",
-      "source": "DailyAI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 41,
-      "date": "2026-12-19T11:06:09+00:00",
-      "ts": 1797678369.0
-    },
-    {
-      "title": "Liquid AI Details ParaTTT for Parallel Test-Time Training Layers",
-      "link": "https://www.unite.ai/liquid-ai-details-parattt-for-parallel-test-time-training-layers/",
-      "summary": "Liquid AI has published new results and implementation details for ParaTTT, a research method that parallelizes the learning updates inside a language model’s neural-network memory. Using models trained on SlimPajama and tested on web-page and US Food and Drug Administration document extraction, the company reports...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 51,
-      "date": "2026-12-19T09:50:05+00:00",
-      "ts": 1797673805.0
-    },
-    {
       "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
       "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
       "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared...",
@@ -1635,21 +1842,6 @@
       "relevance": 54,
       "date": "2026-12-19T09:26:59+00:00",
       "ts": 1797672419.0
-    },
-    {
-      "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
-      "link": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
-      "summary": "X-Humanoid launched TianYi 3.0 at its Global Ecosystem Partner Conference in Yizhuang, Beijing, on December 19, 2026, adding a new robot to a hardware lineup built for developing and deploying embodied AI. The official conference program placed the product launch at 11:00 a.m. local time, with later developer sessions...",
-      "source": "Unite.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "humanoides",
-        "modelos"
-      ],
-      "relevance": 58,
-      "date": "2026-12-19T07:22:04+00:00",
-      "ts": 1797664924.0
     },
     {
       "title": "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model",
@@ -1779,20 +1971,6 @@
       "ts": 1797627789.0
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-18T20:48:26+00:00",
-      "ts": 1797626906.0
-    },
-    {
       "title": "Mathematical proof discovery with Gemini",
       "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "summary": "Algorithms & Theory",
@@ -1845,6 +2023,20 @@
       "relevance": 67,
       "date": "2026-12-18T19:10:24+00:00",
       "ts": 1797621024.0
+    },
+    {
+      "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
+      "link": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
+      "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created what is, to their knowledge, the most...",
+      "source": "TechXplore (IA/ML)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-18T18:40:09+00:00",
+      "ts": 1797619209.0
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -1905,20 +2097,6 @@
       "ts": 1797609600.0
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 59,
-      "date": "2026-12-18T16:00:00+00:00",
-      "ts": 1797609600.0
-    },
-    {
       "title": "STAT+: Claude ‘conjectures’ some very weird biology",
       "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
       "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
@@ -1963,20 +2141,6 @@
       "ts": 1797606000.0
     },
     {
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before,...",
-      "source": "The Guardian (IA)",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 53,
-      "date": "2026-12-18T14:57:29+00:00",
-      "ts": 1797605849.0
-    },
-    {
       "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
       "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first...",
@@ -2005,21 +2169,6 @@
       "relevance": 49,
       "date": "2026-12-18T14:00:00+00:00",
       "ts": 1797602400.0
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the...",
-      "source": "The Verge AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "biomedica",
-        "modelos"
-      ],
-      "relevance": 61,
-      "date": "2026-12-18T13:00:03+00:00",
-      "ts": 1797598803.0
     },
     {
       "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
@@ -2115,34 +2264,6 @@
       "relevance": 51,
       "date": "2026-12-18T10:20:03+00:00",
       "ts": 1797589203.0
-    },
-    {
-      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
-      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
-      "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
-      "source": "STAT News",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 46,
-      "date": "2026-12-18T09:30:00+00:00",
-      "ts": 1797586200.0
-    },
-    {
-      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-      "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
-      "source": "STAT News",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "biomedica"
-      ],
-      "relevance": 22,
-      "date": "2026-12-18T09:30:00+00:00",
-      "ts": 1797586200.0
     },
     {
       "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
@@ -2272,20 +2393,6 @@
       "ts": 1797571629.0
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "summary": "",
-      "source": "Hugging Face",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 47,
-      "date": "2026-12-18T05:00:13+00:00",
-      "ts": 1797570013.0
-    },
-    {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -2324,20 +2431,6 @@
       "relevance": 52,
       "date": "2026-12-18T00:00:00+00:00",
       "ts": 1797552000.0
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 44,
-      "date": "2026-12-17T22:16:36+00:00",
-      "ts": 1797545796.0
     },
     {
       "title": "IEEE GLOBECOM 2026 Industry Panels: Commercial and Standards Realities",
@@ -2381,20 +2474,6 @@
       "ts": 1797532294.0
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 63,
-      "date": "2026-12-17T18:29:37+00:00",
-      "ts": 1797532177.0
-    },
-    {
       "title": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
       "link": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu/",
       "summary": "The service has already deployed its HaloCRM monitoring system with the 4th Infantry Division as it scaled Next Generation Command and Control throughout the past year. The post Sempulse prototyping AI triage device following DIU, Army prize challenge appeared first on DefenseScoop .",
@@ -2436,20 +2515,6 @@
       "relevance": 63,
       "date": "2026-12-17T17:00:00+00:00",
       "ts": 1797526800.0
-    },
-    {
-      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-      "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
-      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
-      "source": "The Robot Report",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "humanoides"
-      ],
-      "relevance": 30,
-      "date": "2026-12-17T16:27:38+00:00",
-      "ts": 1797524858.0
     },
     {
       "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
@@ -2620,18 +2685,6 @@
       "ts": 1797436800.0
     },
     {
-      "title": "A new way to transfer knowledge between AI models by guiding learning priorities",
-      "link": "https://techxplore.com/news/2026-12-knowledge-ai-priorities.html",
-      "summary": "Researchers at Kumamoto University have developed a new method to improve how artificial intelligence (AI) learns from data, particularly when that data contains errors or misleading information. The approach, called Reference-Guided Training (RG), uses comparisons with a reference model to identify which examples may...",
-      "source": "TechXplore (IA/ML)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 58,
-      "date": "2026-12-16T15:40:10+00:00",
-      "ts": 1797435610.0
-    },
-    {
       "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
       "link": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
       "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
@@ -2657,20 +2710,6 @@
       "relevance": 35,
       "date": "2026-12-16T14:01:00+00:00",
       "ts": 1797429660.0
-    },
-    {
-      "title": "US breaks cover with Elite 8 defence revolution",
-      "link": "https://www.army-technology.com/features/us-breaks-cover-with-elite-8-defence-revolution/",
-      "summary": "The US has set out eight distinct lines of spending into autonomous technologies to reinvent military procurement and battlefield operations.",
-      "source": "Army Technology",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "defesa"
-      ],
-      "relevance": 22,
-      "date": "2026-12-16T13:17:12+00:00",
-      "ts": 1797427032.0
     },
     {
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -2798,34 +2837,6 @@
       "ts": 1797363638.0
     },
     {
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "source": "AWS Machine Learning",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 46,
-      "date": "2026-12-15T19:38:01+00:00",
-      "ts": 1797363481.0
-    },
-    {
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-      "source": "AWS Machine Learning",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-15T19:22:56+00:00",
-      "ts": 1797362576.0
-    },
-    {
       "title": "A more helpful creative agent in Google Flow",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "summary": "a video showing the flow launch film",
@@ -2897,6 +2908,20 @@
       "relevance": 51,
       "date": "2026-12-15T16:07:56+00:00",
       "ts": 1797350876.0
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "source": "Hugging Face",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 40,
+      "date": "2026-12-15T15:13:08+00:00",
+      "ts": 1797347588.0
     },
     {
       "title": "Deutsche Telekom Switches On Its Magenta AI Assistant: What Network-Based AI in Phone Calls Means for Telco AI Agents",
@@ -3043,6 +3068,20 @@
       "ts": 1797314626.0
     },
     {
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge...",
+      "source": "Simon Willison",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-14T22:41:58+00:00",
+      "ts": 1797288118.0
+    },
+    {
       "title": "OpenAI lança Skydive para controlar computadores por voz",
       "link": "https://telesintese.com.br/openai-lanca-skydive-para-controlar-computadores-por-voz/",
       "summary": "Nova interface do ChatGPT chega ao Brasil para usuários de macOS e reduz de 11 para dois minutos o tempo médio de execução de tarefas. O post OpenAI lança Skydive para controlar computadores por voz apareceu primeiro em TeleSíntese .",
@@ -3055,20 +3094,6 @@
       "relevance": 51,
       "date": "2026-12-14T21:11:07+00:00",
       "ts": 1797282667.0
-    },
-    {
-      "title": "Ericsson says AI RAN is live at more than 60,000 commercial sites",
-      "link": "https://rcrwireless.com/20261214/ai/ericsson-ai-ran-commercial-sites",
-      "summary": "Operators report throughput and spectral efficiency gains from AI software running on existing 5G networks Bullets: In sum – what to know: Ericsson has announced that its AI RAN software is…",
-      "source": "RCR Wireless",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "telecom"
-      ],
-      "relevance": 22,
-      "date": "2026-12-14T19:15:59+00:00",
-      "ts": 1797275759.0
     },
     {
       "title": "BT and Ciena Bring Quantum-Safe Encryption to a 510km UK Fibre Route: What Layer 1 Protection Means for Critical Networks",
@@ -3180,20 +3205,6 @@
       "ts": 1797235200.0
     },
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI...",
-      "source": "Simon Willison",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 62,
-      "date": "2026-12-13T22:16:51+00:00",
-      "ts": 1797200211.0
-    },
-    {
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow...",
@@ -3230,20 +3241,6 @@
       "relevance": 49,
       "date": "2026-12-12T12:21:28+00:00",
       "ts": 1797078088.0
-    },
-    {
-      "title": "The hidden data problem holding back physical AI",
-      "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-      "source": "The Robot Report",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "humanoides"
-      ],
-      "relevance": 30,
-      "date": "2026-12-11T22:37:08+00:00",
-      "ts": 1797028628.0
     },
     {
       "title": "Analysis: Broadband Forum Publishes TR-474 Issue 1 on Subscriber Session Steering (3S)",
@@ -3571,20 +3568,6 @@
       "ts": 1796769244.0
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "source": "Ars Technica",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 43,
-      "date": "2026-12-08T19:44:47+00:00",
-      "ts": 1796759087.0
-    },
-    {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
@@ -3706,18 +3689,6 @@
       "relevance": 29,
       "date": "2026-12-04T11:20:01+00:00",
       "ts": 1796383201.0
-    },
-    {
-      "title": "BAIR at NeurIPS 2026",
-      "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12...",
-      "source": "BAIR (Berkeley)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 39,
-      "date": "2026-12-04T09:00:00+00:00",
-      "ts": 1796374800.0
     },
     {
       "title": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
@@ -3855,18 +3826,6 @@
       "relevance": 52,
       "date": "2026-12-02T10:50:26+00:00",
       "ts": 1796208626.0
-    },
-    {
-      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-      "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by...",
-      "source": "BAIR (Berkeley)",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 44,
-      "date": "2026-12-02T09:00:00+00:00",
-      "ts": 1796202000.0
     },
     {
       "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
@@ -4279,18 +4238,6 @@
       "ts": 1795125789.0
     },
     {
-      "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
-      "link": "https://spectrum.ieee.org/ai-superintelligence-debate",
-      "summary": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started when Anthropic researcher Jacob Coxon announced his resignation, warning that his employer and OpenAI were “racing...",
-      "source": "IEEE Spectrum",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 41,
-      "date": "2026-11-19T12:00:03+00:00",
-      "ts": 1795089603.0
-    },
-    {
       "title": "Helping AI text detectors keep up with changing conditions",
       "link": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
       "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
@@ -4358,20 +4305,6 @@
       "relevance": 56,
       "date": "2026-11-16T17:01:35+00:00",
       "ts": 1794848495.0
-    },
-    {
-      "title": "Broadening access to AI for scientists",
-      "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "source": "OpenAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 69,
-      "date": "2026-11-16T17:00:00+00:00",
-      "ts": 1794848400.0
     },
     {
       "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
