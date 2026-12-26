@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T12:07:40.049039+00:00",
-  "count": 260,
-  "china_count": 54,
+  "generated_at": "2026-12-26T21:13:43.950777+00:00",
+  "count": 267,
+  "china_count": 62,
   "topic_counts": {
     "humanoides": 8,
-    "modelos": 184,
-    "agentes": 62,
-    "biomedica": 8,
+    "modelos": 190,
+    "agentes": 63,
+    "biomedica": 10,
     "defesa": 12,
     "telecom": 15
   },
@@ -124,7 +124,7 @@
     {
       "source": "KDnuggets",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "TechXplore (IA/ML)",
@@ -134,12 +134,12 @@
     {
       "source": "Last Week in AI",
       "status": "ok (20 itens)",
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "Ars Technica",
@@ -178,8 +178,8 @@
     },
     {
       "source": "Don't Worry About the Vase",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 2
     },
     {
       "source": "Quanta (CS/IA)",
@@ -189,7 +189,7 @@
     {
       "source": "Unite.AI",
       "status": "ok (25 itens)",
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "Towards Data Science",
@@ -203,13 +203,13 @@
     },
     {
       "source": "ChinAI (Jeff Ding)",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 2
     },
     {
       "source": "Recode China AI",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 7
     },
     {
       "source": "Pandaily",
@@ -294,7 +294,7 @@
     {
       "source": "DailyAI",
       "status": "ok (10 itens)",
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "The AI Insider",
@@ -319,7 +319,7 @@
     {
       "source": "Robohub",
       "status": "ok (75 itens)",
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "TechXplore Robotica",
@@ -428,6 +428,49 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 59,
+      "date": "2026-12-26T19:10:36+00:00",
+      "ts": 1798312236.0
+    },
+    {
+      "title": "DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more",
+      "link": "https://dailyai.com/2026/12/dailyai-briefing-opus-protein-data-plus-4-more/",
+      "summary": "Opus and a team’s protein data, China’s AI data rules, Amazon’s talks on shopping agents, PaperCut’s attack warning and Meta’s news bill. The post DailyAI Briefing: Opus quietly cut a team’s protein data, plus 4 more appeared first on DailyAI .",
+      "source": "DailyAI",
+      "region": "china",
+      "category": "pesquisa",
+      "topics": [
+        "biomedica"
+      ],
+      "relevance": 46,
+      "date": "2026-12-26T15:35:41+00:00",
+      "ts": 1798299341.0
+    },
+    {
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the...",
+      "source": "The Decoder",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "biomedica",
+        "modelos"
+      ],
+      "relevance": 73,
+      "date": "2026-12-26T13:36:24+00:00",
+      "ts": 1798292184.0
+    },
     {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
       "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
@@ -625,33 +668,6 @@
       "relevance": 73,
       "date": "2026-12-25T19:35:47+00:00",
       "ts": 1798227347.0
-    },
-    {
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-25T18:45:28+00:00",
-      "ts": 1798224328.0
-    },
-    {
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 35,
-      "date": "2026-12-25T14:43:05+00:00",
-      "ts": 1798209785.0
     },
     {
       "title": "Sakana AI Selected for NEDO’s Physical AI Model Development Project",
@@ -935,20 +951,6 @@
       "relevance": 63,
       "date": "2026-12-24T15:00:00+00:00",
       "ts": 1798124400.0
-    },
-    {
-      "title": "I Spent 2026 Evaluating 39 Engines for OCR",
-      "link": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
-      "summary": "Comparing Claude, Mistral, Qwen, Textract and others on text, tables, schema, geometry, and price The post I Spent 2026 Evaluating 39 Engines for OCR appeared first on Towards Data Science .",
-      "source": "Towards Data Science",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-24T14:18:00+00:00",
-      "ts": 1798121880.0
     },
     {
       "title": "Humanoid Robots Take a Step Back From Legs",
@@ -1280,20 +1282,6 @@
       "ts": 1798051870.0
     },
     {
-      "title": "Fortytwo Launches Laser Blue, Reporting Gains in GPU Optimization and Token Efficiency",
-      "link": "https://www.unite.ai/fortytwo-launches-laser-blue-gpu-optimization-token-efficiency/",
-      "summary": "Fortytwo has launched Laser Blue, its first general-purpose AI model, reporting higher performance than competing models from Google, Anthropic and DeepSeek in its own tests of GPU kernel optimization. The model is built on DeepSeek V4.1 Flash and is designed to evaluate its reasoning as it works through complex...",
-      "source": "Unite.AI",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 59,
-      "date": "2026-12-23T16:29:25+00:00",
-      "ts": 1798043365.0
-    },
-    {
       "title": "Vodafone trials next step for autonomous ‘RoboRAN’",
       "link": "https://totaltele.com/vodafone-trials-next-step-for-autonomous-roboran/",
       "summary": "The Athens trial supports Vodafone’s vision of a network that anticipates demand and adapts as conditions change, wherever customers need connectivity. The post Vodafone trials next step for autonomous ‘RoboRAN’ appeared first on Total Telecom .",
@@ -1521,6 +1509,20 @@
       "relevance": 58,
       "date": "2026-12-22T22:22:39+00:00",
       "ts": 1797978159.0
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "summary": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+      "source": "Don't Worry About the Vase",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 56,
+      "date": "2026-12-22T21:29:01+00:00",
+      "ts": 1797974941.0
     },
     {
       "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
@@ -1878,20 +1880,6 @@
       "ts": 1797876817.0
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 62,
-      "date": "2026-12-21T18:05:35+00:00",
-      "ts": 1797876335.0
-    },
-    {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "summary": "",
@@ -1993,6 +1981,21 @@
       "ts": 1797780041.0
     },
     {
+      "title": "🗞️Apple’s AI Arrives in China, DeepSeek Trains on Nvidia and Huawei Chips, and ByteDance Shuts Down Its Smartphone Agent",
+      "link": "https://www.recodechinaai.com/p/apples-ai-arrives-in-china-deepseek",
+      "summary": "China AI Weekly Digest (Dec 13, 2026-Dec 19, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 68,
+      "date": "2026-12-20T12:36:33+00:00",
+      "ts": 1797770193.0
+    },
+    {
       "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
       "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on...",
@@ -2048,20 +2051,6 @@
       "relevance": 39,
       "date": "2026-12-19T14:24:43+00:00",
       "ts": 1797690283.0
-    },
-    {
-      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-      "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-      "source": "KDnuggets",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 63,
-      "date": "2026-12-19T13:00:00+00:00",
-      "ts": 1797685200.0
     },
     {
       "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
@@ -2303,6 +2292,20 @@
       "relevance": 49,
       "date": "2026-12-18T12:00:01+00:00",
       "ts": 1797595201.0
+    },
+    {
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "link": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces. The post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science .",
+      "source": "Towards Data Science",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 47,
+      "date": "2026-12-18T12:00:00+00:00",
+      "ts": 1797595200.0
     },
     {
       "title": "Anthropic offers up to $100 million in grants to help test hundreds of biology 'conjectures'",
@@ -2879,6 +2882,34 @@
       "ts": 1797235200.0
     },
     {
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "link": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+      "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+      "source": "Don't Worry About the Vase",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-13T13:31:37+00:00",
+      "ts": 1797168697.0
+    },
+    {
+      "title": "🗞️DeepSeek Eyes $250B IPO, OpenAI’s Chinese Subsidiary, and Alibaba Doubles Down on Enterprise AI",
+      "link": "https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese",
+      "summary": "China AI Weekly Digest (Dec 6, 2026-Dec 12, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-13T12:15:38+00:00",
+      "ts": 1797164138.0
+    },
+    {
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow...",
@@ -3195,6 +3226,47 @@
       "relevance": 30,
       "date": "2026-12-07T18:00:00+00:00",
       "ts": 1796666400.0
+    },
+    {
+      "title": "🤖Will Robotics’ ‘ChatGPT Moment’ Come From China?",
+      "link": "https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come",
+      "summary": "China dominates humanoid robot shipments. Yet despite billions in funding and Unitree’s IPO, frontier US AI models, trade barriers, and limited real-world adoption challenge its global ambitions.",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "humanoides",
+        "modelos"
+      ],
+      "relevance": 68,
+      "date": "2026-12-07T13:10:30+00:00",
+      "ts": 1796649030.0
+    },
+    {
+      "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
+      "link": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
+      "summary": "Greetings from a world where…",
+      "source": "ChinAI (Jeff Ding)",
+      "region": "china",
+      "category": "geral",
+      "topics": [],
+      "relevance": 24,
+      "date": "2026-12-07T12:21:30+00:00",
+      "ts": 1796646090.0
+    },
+    {
+      "title": "🗞️DeepSeek Pulls Safety Report, MiniMax’s M4, and Chinese Companies Pivot to Domestic Chips",
+      "link": "https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs",
+      "summary": "China AI Weekly Digest (Nov 30, 2026-December 5, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 63,
+      "date": "2026-12-06T13:46:26+00:00",
+      "ts": 1796564786.0
     },
     {
       "title": "Fantastic ML Discoveries and Where to Find Them",
@@ -3573,6 +3645,21 @@
       "ts": 1796014800.0
     },
     {
+      "title": "🗞️Jensen’s Return, ByteDance’s Agent Push, and MiniMax Under Scrutiny",
+      "link": "https://www.recodechinaai.com/p/jensens-return-bytedances-agent-push",
+      "summary": "China AI Weekly Digest (Nov 21, 2026-Nov 28, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 64,
+      "date": "2026-11-27T13:09:07+00:00",
+      "ts": 1795784947.0
+    },
+    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "summary": "",
@@ -3643,6 +3730,18 @@
       "ts": 1795478400.0
     },
     {
+      "title": "ChinAI #383: China’s struggling robotics companies",
+      "link": "https://chinai.substack.com/p/chinai-383-chinas-struggling-robotics-e5a",
+      "summary": "Greetings from a world where…",
+      "source": "ChinAI (Jeff Ding)",
+      "region": "china",
+      "category": "geral",
+      "topics": [],
+      "relevance": 24,
+      "date": "2026-11-23T18:02:42+00:00",
+      "ts": 1795456962.0
+    },
+    {
       "title": "The Agentic State",
       "link": "https://www.chinatalk.media/p/the-agentic-state",
       "summary": "How AI can transform government for the better",
@@ -3681,6 +3780,20 @@
       "relevance": 51,
       "date": "2026-11-23T00:00:00+00:00",
       "ts": 1795392000.0
+    },
+    {
+      "title": "🗞️New Chip Restrictions, DeepSeek’s Funding Ownership, and the Cost of Tencent’s AI Push",
+      "link": "https://www.recodechinaai.com/p/new-chip-restrictions-deepseeks-funding",
+      "summary": "China AI Weekly Digest (Nov 15, 2026-Nov 21, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 56,
+      "date": "2026-11-22T13:33:55+00:00",
+      "ts": 1795354435.0
     },
     {
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
@@ -3933,6 +4046,20 @@
       "ts": 1794787200.0
     },
     {
+      "title": "🗞️Nvidia Without Jensen, Alibaba’s Chip IPO, and Qwen4’s First Look",
+      "link": "https://www.recodechinaai.com/p/nvidia-without-jensen-alibabas-chip",
+      "summary": "China AI Weekly Digest (Nov 8, 2026-Nov 16, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-11-15T13:06:31+00:00",
+      "ts": 1794747991.0
+    },
+    {
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "link": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
       "summary": "The Methods Behind How LLMs Represent Token Positions",
@@ -4038,34 +4165,6 @@
       "relevance": 42,
       "date": "2026-11-12T00:00:00+00:00",
       "ts": 1794441600.0
-    },
-    {
-      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-      "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
-      "source": "Last Week in AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 43,
-      "date": "2026-11-11T14:21:42+00:00",
-      "ts": 1794406902.0
-    },
-    {
-      "title": "AI100 report released: embodied AI highlighted as grand challenge",
-      "link": "https://robohub.org/ai100-report-released-embodied-ai-highlighted-as-grand-challenge/",
-      "summary": "The One Hundred Year Study on Artificial Intelligence (AI100) is a longitudinal study that assesses AI’s development and societal impact. Reports are released once every five years, with the 2026 edition the third in the series. The title of this year’s report is “AI Goes Mainstream: The Scaling Era and the Rise of...",
-      "source": "Robohub",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "humanoides"
-      ],
-      "relevance": 53,
-      "date": "2026-11-11T13:48:55+00:00",
-      "ts": 1794404935.0
     }
   ]
 }
