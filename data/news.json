@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T15:07:37.274957+00:00",
-  "count": 247,
-  "china_count": 51,
+  "generated_at": "2026-12-29T01:22:08.117586+00:00",
+  "count": 236,
+  "china_count": 49,
   "topic_counts": {
     "humanoides": 7,
-    "modelos": 177,
-    "agentes": 55,
+    "modelos": 169,
+    "agentes": 52,
     "biomedica": 8,
-    "defesa": 10,
+    "defesa": 11,
     "telecom": 15
   },
   "sources": [
@@ -99,12 +99,12 @@
     {
       "source": "MarkTechPost",
       "status": "ok (10 itens)",
-      "kept": 7
+      "kept": 5
     },
     {
       "source": "The Decoder",
-      "status": "ok (10 itens)",
-      "kept": 9
+      "status": "ERRO: <urlopen error timed out>",
+      "kept": 0
     },
     {
       "source": "MIT Tech Review",
@@ -149,7 +149,7 @@
     {
       "source": "The Verge AI",
       "status": "ok (10 itens)",
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Wired AI",
@@ -239,7 +239,7 @@
     {
       "source": "ChinaTalk",
       "status": "ok (20 itens)",
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "AI China News",
@@ -308,8 +308,8 @@
     },
     {
       "source": "The Robot Report",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (15 itens)",
+      "kept": 1
     },
     {
       "source": "IEEE Spectrum Robotica",
@@ -354,7 +354,7 @@
     {
       "source": "Breaking Defense",
       "status": "ok (30 itens)",
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Defense One (Tech)",
@@ -429,6 +429,93 @@
   ],
   "items": [
     {
+      "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
+      "link": "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/",
+      "summary": "Addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 49,
+      "date": "2026-12-29T01:02:08+00:00",
+      "ts": 1798506128.0
+    },
+    {
+      "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
+      "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
+      "summary": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
+      "source": "Breaking Defense",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "defesa"
+      ],
+      "relevance": 28,
+      "date": "2026-12-28T20:00:00+00:00",
+      "ts": 1798488000.0
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable...",
+      "source": "AWS Machine Learning",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-28T18:05:17+00:00",
+      "ts": 1798481117.0
+    },
+    {
+      "title": "Reflection AI Details Beam 1.0 Inference Gains and Serving Trade-Offs",
+      "link": "https://www.unite.ai/reflection-ai-details-beam-1-0-inference-gains-and-serving-trade-offs/",
+      "summary": "Reflection AI has published detailed serving results and deployment guidance for Beam 1.0, combining lower-precision checkpoints, engine-specific kernels and a speculative-decoding drafter to reduce the GPU footprint and accelerate generation. The December 28, 2026 post also documents the limits: the largest...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 40,
+      "date": "2026-12-28T17:42:05+00:00",
+      "ts": 1798479725.0
+    },
+    {
+      "title": "AWS Previews Codex-Powered Managed Agents on Amazon Bedrock",
+      "link": "https://www.unite.ai/aws-previews-codex-powered-managed-agents-on-amazon-bedrock/",
+      "summary": "AWS customers in select AWS Regions can now use a preview of Amazon Bedrock Managed Agents for OpenAI to run agents powered by OpenAI models that retain context across long-running tasks without operating their own agent loop. AWS introduced the service on December 28, 2026, with no separate BMA fee during preview;...",
+      "source": "Unite.AI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 45,
+      "date": "2026-12-28T17:27:04+00:00",
+      "ts": 1798478824.0
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your...",
+      "source": "AWS Machine Learning",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 56,
+      "date": "2026-12-28T17:08:11+00:00",
+      "ts": 1798477691.0
+    },
+    {
       "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
       "link": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
       "summary": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science .",
@@ -457,7 +544,7 @@
       "ts": 1798466423.0
     },
     {
-      "title": "LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop",
+      "title": "Claude Desktop Drops Umber Finch Device Check, Outside Developers Find",
       "link": "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
       "summary": "The stable Claude Desktop 20.3155.2 release no longer ships the Umber Finch device-check module in its official macOS arm64 and Windows x64 packages, according to a December 28, 2026 update to LiteLoaderCC’s investigation. The finding leaves open whether Anthropic substituted another device-check mechanism or changed...",
       "source": "Unite.AI",
@@ -528,34 +615,6 @@
       "ts": 1798459200.0
     },
     {
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 46,
-      "date": "2026-12-28T11:45:23+00:00",
-      "ts": 1798458323.0
-    },
-    {
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 50,
-      "date": "2026-12-28T11:11:06+00:00",
-      "ts": 1798456266.0
-    },
-    {
       "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
       "link": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
       "summary": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop",
@@ -568,20 +627,6 @@
       "relevance": 52,
       "date": "2026-12-28T10:47:11+00:00",
       "ts": 1798454831.0
-    },
-    {
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 63,
-      "date": "2026-12-28T10:24:36+00:00",
-      "ts": 1798453476.0
     },
     {
       "title": "Freebuff Brings Total Funding to $15M for Ad-Supported AI Assistant and Coding Agent",
@@ -684,34 +729,6 @@
       "ts": 1798399942.0
     },
     {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 65,
-      "date": "2026-12-27T18:35:03+00:00",
-      "ts": 1798396503.0
-    },
-    {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 72,
-      "date": "2026-12-27T15:09:44+00:00",
-      "ts": 1798384184.0
-    },
-    {
       "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
       "link": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
       "summary": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed to preserve defensive security, education and other...",
@@ -726,20 +743,6 @@
       "ts": 1798384083.0
     },
     {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 56,
-      "date": "2026-12-27T14:19:17+00:00",
-      "ts": 1798381157.0
-    },
-    {
       "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
       "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
       "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared...",
@@ -752,48 +755,6 @@
       "relevance": 63,
       "date": "2026-12-27T10:47:20+00:00",
       "ts": 1798368440.0
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 37,
-      "date": "2026-12-27T10:45:24+00:00",
-      "ts": 1798368324.0
-    },
-    {
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article...",
-      "source": "The Decoder",
-      "region": "china",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 50,
-      "date": "2026-12-27T09:54:10+00:00",
-      "ts": 1798365250.0
-    },
-    {
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 52,
-      "date": "2026-12-27T09:50:42+00:00",
-      "ts": 1798365042.0
     },
     {
       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
@@ -936,21 +897,6 @@
       "ts": 1798281000.0
     },
     {
-      "title": "Ant Group Releases Ling-3.3-flash for Multimodal Agentic Workflows",
-      "link": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
-      "summary": "Developers can now download and self-host Ant Group’s Ling-3.3-flash under the MIT license for agentic workloads involving text, images and video. In its December 26, 2026 announcement, Ant Group reported stronger agentic results than Ling-3.2-flash at the same parameter scale and up to 2.75 times the maximum request...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 51,
-      "date": "2026-12-26T08:19:03+00:00",
-      "ts": 1798273143.0
-    },
-    {
       "title": "After FBI bust, WSJ finds North Korean hackers used US chatbots",
       "link": "https://dailyai.com/2026/12/north-korea-facestealer-hackers-us-chatbots-wsj/",
       "summary": "The FaceStealer crew used Gemini, Claude, ChatGPT and Grok to write malware and pick targets in a scheme the FBI says stole more than $400 million. The post After FBI bust, WSJ finds North Korean hackers used US chatbots appeared first on DailyAI .",
@@ -1005,20 +951,6 @@
       "relevance": 54,
       "date": "2026-12-26T07:11:21+00:00",
       "ts": 1798269081.0
-    },
-    {
-      "title": "Sakana AI Selected for NEDO’s Physical AI Model Development Project",
-      "link": "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/",
-      "summary": "Japan’s New Energy and Industrial Technology Development Organization has selected Sakana AI for a research project that will use AI agents to improve the language and world models needed for physical AI, in which systems perceive and act in the real world. The December 25, 2026 decision places the startup’s...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "humanoides"
-      ],
-      "relevance": 48,
-      "date": "2026-12-25T12:56:02+00:00",
-      "ts": 1798203362.0
     },
     {
       "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
@@ -1320,20 +1252,6 @@
       "ts": 1798106400.0
     },
     {
-      "title": "Microsoft Details Agentic Attack Costs and Operational Failures",
-      "link": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/",
-      "summary": "Microsoft Security Research and Microsoft Threat Intelligence analyzed hundreds of exposed attacker-controlled servers, recovering work files, configurations and AI-agent conversations that show operators delegating attack decisions while struggling with fabricated results and misunderstood objectives. Published...",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 50,
-      "date": "2026-12-24T07:43:04+00:00",
-      "ts": 1798098184.0
-    },
-    {
       "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
       "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
       "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had...",
@@ -1375,20 +1293,6 @@
       "relevance": 51,
       "date": "2026-12-24T06:24:24+00:00",
       "ts": 1798093464.0
-    },
-    {
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on...",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 66,
-      "date": "2026-12-24T06:13:54+00:00",
-      "ts": 1798092834.0
     },
     {
       "title": "Telecom AI Agents: How Systems Integrators Turn Pilots Into Production",
@@ -1490,20 +1394,6 @@
       "relevance": 48,
       "date": "2026-12-23T15:47:02+00:00",
       "ts": 1798040822.0
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it...",
-      "source": "The Verge AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 63,
-      "date": "2026-12-23T15:13:22+00:00",
-      "ts": 1798038802.0
     },
     {
       "title": "Misbehavior by Anthropic AI agents becoming harder to detect: Report",
@@ -1662,18 +1552,6 @@
       "relevance": 58,
       "date": "2026-12-22T22:22:39+00:00",
       "ts": 1797978159.0
-    },
-    {
-      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a...",
-      "source": "AWS Machine Learning",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 44,
-      "date": "2026-12-22T19:42:53+00:00",
-      "ts": 1797968573.0
     },
     {
       "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
@@ -1979,21 +1857,6 @@
       "ts": 1797829138.0
     },
     {
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos",
-        "agentes"
-      ],
-      "relevance": 63,
-      "date": "2026-12-21T04:24:45+00:00",
-      "ts": 1797827085.0
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -2105,20 +1968,6 @@
       "relevance": 49,
       "date": "2026-12-18T19:40:00+00:00",
       "ts": 1797622800.0
-    },
-    {
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-      "source": "AWS Machine Learning",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 67,
-      "date": "2026-12-18T19:10:24+00:00",
-      "ts": 1797621024.0
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -2357,6 +2206,32 @@
       "relevance": 63,
       "date": "2026-12-17T17:00:00+00:00",
       "ts": 1797526800.0
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "source": "Google AI / DeepMind",
+      "region": "global",
+      "category": "geral",
+      "topics": [],
+      "relevance": 26,
+      "date": "2026-12-17T17:00:00+00:00",
+      "ts": 1797526800.0
+    },
+    {
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+      "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+      "source": "The Robot Report",
+      "region": "global",
+      "category": "geral",
+      "topics": [
+        "humanoides"
+      ],
+      "relevance": 30,
+      "date": "2026-12-17T16:27:38+00:00",
+      "ts": 1797524858.0
     },
     {
       "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
@@ -3193,20 +3068,6 @@
       "ts": 1796342400.0
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "source": "Google AI / DeepMind",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 64,
-      "date": "2026-12-03T18:00:00+00:00",
-      "ts": 1796320800.0
-    },
-    {
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
       "summary": "Generative AI",
@@ -3555,20 +3416,6 @@
       "relevance": 69,
       "date": "2026-11-24T00:00:00+00:00",
       "ts": 1795478400.0
-    },
-    {
-      "title": "The Agentic State",
-      "link": "https://www.chinatalk.media/p/the-agentic-state",
-      "summary": "How AI can transform government for the better",
-      "source": "ChinaTalk",
-      "region": "china",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 44,
-      "date": "2026-11-23T11:58:38+00:00",
-      "ts": 1795435118.0
     },
     {
       "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
