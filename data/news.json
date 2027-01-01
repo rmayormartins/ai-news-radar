@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T14:11:21.654113+00:00",
+  "generated_at": "2027-01-01T23:00:20.891548+00:00",
   "count": 303,
-  "china_count": 63,
+  "china_count": 72,
   "topic_counts": {
-    "humanoides": 12,
-    "modelos": 209,
-    "agentes": 62,
-    "biomedica": 14,
+    "humanoides": 13,
+    "modelos": 208,
+    "agentes": 64,
+    "biomedica": 11,
     "defesa": 12,
     "telecom": 18
   },
@@ -99,12 +99,12 @@
     {
       "source": "MarkTechPost",
       "status": "ok (10 itens)",
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "The Decoder",
-      "status": "ok (10 itens)",
-      "kept": 8
+      "status": "ERRO: <urlopen error timed out>",
+      "kept": 0
     },
     {
       "source": "MIT Tech Review",
@@ -139,7 +139,7 @@
     {
       "source": "TechCrunch",
       "status": "ok (20 itens)",
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Ars Technica",
@@ -149,7 +149,7 @@
     {
       "source": "The Verge AI",
       "status": "ok (10 itens)",
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Wired AI",
@@ -178,8 +178,8 @@
     },
     {
       "source": "Don't Worry About the Vase",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 4
     },
     {
       "source": "Quanta (CS/IA)",
@@ -203,13 +203,13 @@
     },
     {
       "source": "ChinAI (Jeff Ding)",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 2
     },
     {
       "source": "Recode China AI",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (20 itens)",
+      "kept": 7
     },
     {
       "source": "Pandaily",
@@ -279,7 +279,7 @@
     {
       "source": "Microsoft Research",
       "status": "ok (10 itens)",
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "The Guardian (IA)",
@@ -288,7 +288,7 @@
     },
     {
       "source": "AI News",
-      "status": "ERRO: HTTP Error 502: Bad Gateway",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
@@ -339,7 +339,7 @@
     {
       "source": "Medical Xpress",
       "status": "ok (30 itens)",
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "arXiv eess.IV (imagem)",
@@ -429,18 +429,32 @@
   ],
   "items": [
     {
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on...",
-      "source": "The Decoder",
+      "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+      "link": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+      "summary": "Developers can now download and fine-tune Arcee AI’s Neo-Flash-Base and Neo-Lite-Base, two open-weight language models available under the OpenMDW License, version 1.1. Arcee AI’s January 1, 2027 announcement introduces them as the first releases in its second-generation Neo family, with 524,288-token, or 512K,...",
+      "source": "Unite.AI",
       "region": "global",
       "category": "modelo",
       "topics": [
         "modelos"
       ],
-      "relevance": 66,
-      "date": "2027-01-01T13:23:51+00:00",
-      "ts": 1798809831.0
+      "relevance": 58,
+      "date": "2027-01-01T21:01:04+00:00",
+      "ts": 1798837264.0
+    },
+    {
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards...",
+      "source": "The Guardian (IA)",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 43,
+      "date": "2027-01-01T15:00:23+00:00",
+      "ts": 1798815623.0
     },
     {
       "title": "US AI models are pulling ahead, but Beijing still has an edge",
@@ -484,34 +498,6 @@
       "relevance": 53,
       "date": "2027-01-01T11:31:08+00:00",
       "ts": 1798803068.0
-    },
-    {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic,...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 58,
-      "date": "2027-01-01T09:01:47+00:00",
-      "ts": 1798794107.0
-    },
-    {
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
-      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 45,
-      "date": "2027-01-01T08:01:11+00:00",
-      "ts": 1798790471.0
     },
     {
       "title": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
@@ -1280,20 +1266,6 @@
       "ts": 1798731293.0
     },
     {
-      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 29,
-      "date": "2026-12-31T13:59:56+00:00",
-      "ts": 1798725596.0
-    },
-    {
       "title": "Finding where breast cancer has spread: AI scans medical records to spot metastatic disease",
       "link": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
       "summary": "One of the first things I noticed while working with oncology data at Mayo Clinic was how difficult it can be to answer what seems like a simple question: Where did a patient's cancer spread?",
@@ -1308,21 +1280,6 @@
       "ts": 1798725001.0
     },
     {
-      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "biomedica",
-        "modelos"
-      ],
-      "relevance": 59,
-      "date": "2026-12-31T13:31:12+00:00",
-      "ts": 1798723872.0
-    },
-    {
       "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
       "link": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
       "summary": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
@@ -1335,20 +1292,6 @@
       "relevance": 48,
       "date": "2026-12-31T13:00:00+00:00",
       "ts": 1798722000.0
-    },
-    {
-      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 29,
-      "date": "2026-12-31T12:33:29+00:00",
-      "ts": 1798720409.0
     },
     {
       "title": "China Physical AI Roundup: AI² Robotics Unveils AlphaBrain 2.0, Plus Xiaomi, Alibaba and ByteDance",
@@ -1549,6 +1492,20 @@
       "ts": 1798681373.0
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "source": "Hugging Face",
+      "region": "global",
+      "category": "pesquisa",
+      "topics": [
+        "agentes"
+      ],
+      "relevance": 45,
+      "date": "2026-12-31T00:00:00+00:00",
+      "ts": 1798675200.0
+    },
+    {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
       "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
@@ -1576,21 +1533,6 @@
       "relevance": 61,
       "date": "2026-12-30T23:25:25+00:00",
       "ts": 1798673125.0
-    },
-    {
-      "title": "Bamboocloud Raises Nearly RMB 300M Series D for AI Agent Governance",
-      "link": "https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/",
-      "summary": "Bamboocloud has completed a Series D financing it characterized as nearly RMB 300 million, directing new capital toward AI agent identity and entitlement controls. The funding is intended to help enterprises verify which agent is acting, limit its authority during a task and preserve an audit trail for its actions....",
-      "source": "Unite.AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "agentes",
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-30T21:45:03+00:00",
-      "ts": 1798667103.0
     },
     {
       "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
@@ -1622,20 +1564,6 @@
       "ts": 1798660800.0
     },
     {
-      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make...",
-      "source": "The Decoder",
-      "region": "global",
-      "category": "geral",
-      "topics": [
-        "biomedica"
-      ],
-      "relevance": 24,
-      "date": "2026-12-30T18:17:47+00:00",
-      "ts": 1798654667.0
-    },
-    {
       "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
       "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
       "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
@@ -1651,18 +1579,16 @@
       "ts": 1798654529.0
     },
     {
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people....",
-      "source": "The Decoder",
+      "title": "Anthropic and Alignment",
+      "link": "https://thezvi.substack.com/p/anthropic-and-alignment",
+      "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+      "source": "Don't Worry About the Vase",
       "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 69,
-      "date": "2026-12-30T17:35:15+00:00",
-      "ts": 1798652115.0
+      "category": "pesquisa",
+      "topics": [],
+      "relevance": 50,
+      "date": "2026-12-30T16:40:53+00:00",
+      "ts": 1798648853.0
     },
     {
       "title": "Anthropic cut off SpaceX after Claude was used to train Grok",
@@ -1677,20 +1603,6 @@
       "relevance": 59,
       "date": "2026-12-30T16:03:48+00:00",
       "ts": 1798646628.0
-    },
-    {
-      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions;...",
-      "source": "The Guardian (IA)",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 42,
-      "date": "2026-12-30T16:00:26+00:00",
-      "ts": 1798646426.0
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -1890,20 +1802,6 @@
       "ts": 1798596698.0
     },
     {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "source": "Hugging Face",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "agentes"
-      ],
-      "relevance": 45,
-      "date": "2026-12-30T00:00:00+00:00",
-      "ts": 1798588800.0
-    },
-    {
       "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
       "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
       "summary": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rogue actor exploited a...",
@@ -1989,20 +1887,6 @@
       "ts": 1798563005.0
     },
     {
-      "title": "Researchers teach AI to link brain structure and activity, improving depression classification",
-      "link": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html",
-      "summary": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging...",
-      "source": "Medical Xpress",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [
-        "biomedica"
-      ],
-      "relevance": 34,
-      "date": "2026-12-29T15:20:01+00:00",
-      "ts": 1798557601.0
-    },
-    {
       "title": "The latest AI news we announced in December 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
@@ -2055,20 +1939,6 @@
         "agentes"
       ],
       "relevance": 53,
-      "date": "2026-12-29T13:00:00+00:00",
-      "ts": 1798549200.0
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-      "source": "The Verge AI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 46,
       "date": "2026-12-29T13:00:00+00:00",
       "ts": 1798549200.0
     },
@@ -2171,20 +2041,6 @@
       "ts": 1798525116.0
     },
     {
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and...",
-      "source": "MarkTechPost",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 54,
-      "date": "2026-12-29T03:48:13+00:00",
-      "ts": 1798516093.0
-    },
-    {
       "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
       "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
       "summary": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
@@ -2258,6 +2114,20 @@
       "ts": 1798462800.0
     },
     {
+      "title": "Claude Opus 5.6 Is Capable But Troubled",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "summary": "I am a fan of both Opus 5.6 and Astra 6.3.",
+      "source": "Don't Worry About the Vase",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 46,
+      "date": "2026-12-28T12:49:35+00:00",
+      "ts": 1798462175.0
+    },
+    {
       "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
       "link": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
       "summary": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%. The post One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on Towards Data Science .",
@@ -2284,6 +2154,20 @@
       "relevance": 53,
       "date": "2026-12-27T19:32:22+00:00",
       "ts": 1798399942.0
+    },
+    {
+      "title": "🗞️Washington Tightens Chip Controls, China’s AI Labs Race to Deliver Cheaper, More Powerful Models, and ByteDance’s AI Chief Departs",
+      "link": "https://www.recodechinaai.com/p/washington-tightens-chip-controls",
+      "summary": "China AI Weekly Digest (Dec 20, 2026-Dec 26, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 46,
+      "date": "2026-12-27T13:54:27+00:00",
+      "ts": 1798379667.0
     },
     {
       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
@@ -2471,20 +2355,6 @@
       "relevance": 50,
       "date": "2026-12-24T15:01:29+00:00",
       "ts": 1798124489.0
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "source": "TechCrunch",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 63,
-      "date": "2026-12-24T15:00:00+00:00",
-      "ts": 1798124400.0
     },
     {
       "title": "I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks",
@@ -2819,6 +2689,20 @@
       "ts": 1797978159.0
     },
     {
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "summary": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+      "source": "Don't Worry About the Vase",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 56,
+      "date": "2026-12-22T21:29:01+00:00",
+      "ts": 1797974941.0
+    },
+    {
       "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
       "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as...",
@@ -3106,6 +2990,21 @@
       "relevance": 72,
       "date": "2026-12-21T00:00:00+00:00",
       "ts": 1797811200.0
+    },
+    {
+      "title": "🗞️Apple’s AI Arrives in China, DeepSeek Trains on Nvidia and Huawei Chips, and ByteDance Shuts Down Its Smartphone Agent",
+      "link": "https://www.recodechinaai.com/p/apples-ai-arrives-in-china-deepseek",
+      "summary": "China AI Weekly Digest (Dec 13, 2026-Dec 19, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 68,
+      "date": "2026-12-20T12:36:33+00:00",
+      "ts": 1797770193.0
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -3400,6 +3299,20 @@
       "relevance": 34,
       "date": "2026-12-17T03:26:24+00:00",
       "ts": 1797477984.0
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 67,
+      "date": "2026-12-17T00:00:00+00:00",
+      "ts": 1797465600.0
     },
     {
       "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
@@ -3780,6 +3693,34 @@
       "ts": 1797235200.0
     },
     {
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "link": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+      "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+      "source": "Don't Worry About the Vase",
+      "region": "global",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 44,
+      "date": "2026-12-13T13:31:37+00:00",
+      "ts": 1797168697.0
+    },
+    {
+      "title": "🗞️DeepSeek Eyes $250B IPO, OpenAI’s Chinese Subsidiary, and Alibaba Doubles Down on Enterprise AI",
+      "link": "https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese",
+      "summary": "China AI Weekly Digest (Dec 6, 2026-Dec 12, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 55,
+      "date": "2026-12-13T12:15:38+00:00",
+      "ts": 1797164138.0
+    },
+    {
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow...",
@@ -4014,6 +3955,47 @@
       "relevance": 64,
       "date": "2026-12-08T16:12:03+00:00",
       "ts": 1796746323.0
+    },
+    {
+      "title": "🤖Will Robotics’ ‘ChatGPT Moment’ Come From China?",
+      "link": "https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come",
+      "summary": "China dominates humanoid robot shipments. Yet despite billions in funding and Unitree’s IPO, frontier US AI models, trade barriers, and limited real-world adoption challenge its global ambitions.",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "humanoides",
+        "modelos"
+      ],
+      "relevance": 68,
+      "date": "2026-12-07T13:10:30+00:00",
+      "ts": 1796649030.0
+    },
+    {
+      "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
+      "link": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
+      "summary": "Greetings from a world where…",
+      "source": "ChinAI (Jeff Ding)",
+      "region": "china",
+      "category": "geral",
+      "topics": [],
+      "relevance": 24,
+      "date": "2026-12-07T12:21:30+00:00",
+      "ts": 1796646090.0
+    },
+    {
+      "title": "🗞️DeepSeek Pulls Safety Report, MiniMax’s M4, and Chinese Companies Pivot to Domestic Chips",
+      "link": "https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs",
+      "summary": "China AI Weekly Digest (Nov 30, 2026-December 5, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 63,
+      "date": "2026-12-06T13:46:26+00:00",
+      "ts": 1796564786.0
     },
     {
       "title": "Fantastic ML Discoveries and Where to Find Them",
@@ -4364,6 +4346,21 @@
       "ts": 1796014800.0
     },
     {
+      "title": "🗞️Jensen’s Return, ByteDance’s Agent Push, and MiniMax Under Scrutiny",
+      "link": "https://www.recodechinaai.com/p/jensens-return-bytedances-agent-push",
+      "summary": "China AI Weekly Digest (Nov 21, 2026-Nov 28, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "agentes",
+        "modelos"
+      ],
+      "relevance": 64,
+      "date": "2026-11-27T13:09:07+00:00",
+      "ts": 1795784947.0
+    },
+    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "summary": "",
@@ -4463,6 +4460,18 @@
       "ts": 1795478400.0
     },
     {
+      "title": "ChinAI #383: China’s struggling robotics companies",
+      "link": "https://chinai.substack.com/p/chinai-383-chinas-struggling-robotics-e5a",
+      "summary": "Greetings from a world where…",
+      "source": "ChinAI (Jeff Ding)",
+      "region": "china",
+      "category": "geral",
+      "topics": [],
+      "relevance": 24,
+      "date": "2026-11-23T18:02:42+00:00",
+      "ts": 1795456962.0
+    },
+    {
       "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
       "link": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
       "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
@@ -4487,6 +4496,20 @@
       "relevance": 51,
       "date": "2026-11-23T00:00:00+00:00",
       "ts": 1795392000.0
+    },
+    {
+      "title": "🗞️New Chip Restrictions, DeepSeek’s Funding Ownership, and the Cost of Tencent’s AI Push",
+      "link": "https://www.recodechinaai.com/p/new-chip-restrictions-deepseeks-funding",
+      "summary": "China AI Weekly Digest (Nov 15, 2026-Nov 21, 2026)",
+      "source": "Recode China AI",
+      "region": "china",
+      "category": "modelo",
+      "topics": [
+        "modelos"
+      ],
+      "relevance": 56,
+      "date": "2026-11-22T13:33:55+00:00",
+      "ts": 1795354435.0
     },
     {
       "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
@@ -4626,32 +4649,6 @@
       "relevance": 51,
       "date": "2026-11-18T00:00:00+00:00",
       "ts": 1794960000.0
-    },
-    {
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "source": "OpenAI",
-      "region": "global",
-      "category": "modelo",
-      "topics": [
-        "modelos"
-      ],
-      "relevance": 73,
-      "date": "2026-11-17T17:45:00+00:00",
-      "ts": 1794937500.0
-    },
-    {
-      "title": "Can AI help build a healthier future?",
-      "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-      "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier...",
-      "source": "Microsoft Research",
-      "region": "global",
-      "category": "pesquisa",
-      "topics": [],
-      "relevance": 37,
-      "date": "2026-11-17T16:52:17+00:00",
-      "ts": 1794934337.0
     }
   ]
 }
